@@ -5,7 +5,7 @@ function HomePage() {
         <>
             <div className="header">
                 <div className="left-section">
-                    <a href="index.html" className="header-link">
+                    <a href="/" className="header-link">
                     <img className="logo"
                         src="https://ik.imagekit.io/dfg52xsnm/Image-project/logo/d6560e90-2f46-454f-9922-b69e61d17964.png?updatedAt=1795429368518" />
                     <img className="mobile-logo"
@@ -22,12 +22,12 @@ function HomePage() {
             </div>
 
             <div className="right-section">
-                <a className="orders-link header-link" href="orders.html">
+                <a className="orders-link header-link" href="/orders">
 
                 <span className="orders-text">Orders</span>
                 </a>
 
-                <a className="cart-link header-link" href="checkout.html">
+                <a className="cart-link header-link" href="/checkout">
                 <img className="cart-icon" src="images/icons/cart-icon.png" />
                 <div className="cart-quantity">3</div>
                 <div className="cart-text">Cart</div>
