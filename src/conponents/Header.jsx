@@ -7,7 +7,7 @@ function Header() {
                 <div className="left-section">
                     <Link to="/" className="header-link">
                     <img className="logo"
-                        src="https://ik.imagekit.io/dfg52xsnm/Image-project/logo/d6560e90-2f46-454f-9922-b69e61d17964.png?updatedAt=1795429368518" />
+                        src="../../public/images/goGreen.png" />
                     <img className="mobile-logo"
                         src="images/mobile-logo-white.png" />
                     </Link>

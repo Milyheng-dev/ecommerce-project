@@ -2,10 +2,17 @@
 .footer {
   width: 100%;
   background: #f8f8f8;
-  color: #333;
+  color: #fdfdfd;
   margin-top: 100px;
   font-family: Arial, sans-serif;
   margin-bottom: 0px;
+}
+
+.background-image {
+    background-image: url('../../public/images/footer/khmerBg.png');
+    background-repeat: no-repeat; /* prevents repeating */
+    background-size: cover;       /* makes the image cover the element */
+    background-position: center;  /* centers the image */
 }
 
 .footer-container {
@@ -20,7 +27,7 @@
 
 /* Brand */
 .footer-logo {
-  color: #642b8f;
+  color: #0c0c0c;
   font-size: 25px;
   font-weight: 800;
   margin-bottom: 15px;
@@ -31,7 +38,7 @@
 }
 
 .footer-brand p {
-  color: #777;
+  color: #000000;
   font-size: 14px;
   line-height: 1.8;
   max-width: 280px;
@@ -46,14 +53,14 @@
 
 .footer-column h3 {
   font-size: 16px;
-  color: #222;
+  color: #040404;
   margin-bottom: 8px;
   font-weight: 700;
 }
 
 .footer-column a,
 .footer-column p {
-  color: #777;
+  color: #000000;
   font-size: 14px;
   text-decoration: none;
   margin: 0;
@@ -72,7 +79,7 @@
 }
 
 .footer-bottom p {
-  color: #888;
+  color: #0a0a0a;
   font-size: 13px;
   margin: 0;
 }

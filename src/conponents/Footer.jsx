@@ -3,13 +3,13 @@ import "./footer.css";
 
 const Footer = () => {
   return (
-    <footer className="footer">
+    <footer className="footer background-image">
       <div className="footer-container">
 
         {/* Brand */}
         <div className="footer-brand">
           <h2 className="footer-logo">
-            <span>♥</span> MuyTeuk
+             MuyTeuk
           </h2>
           <p>
             Your trusted online shopping destination.
@@ -45,8 +45,8 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} MyTeuk.
-          All rights reserved.
+          © {new Date().getFullYear()} <b>MyTeuk.
+          All rights reserved.</b>
         </p>
       </div>
     </footer>
