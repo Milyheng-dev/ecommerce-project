@@ -1,6 +1,6 @@
 import './checkout-header.css';
 import './checkout.css';
-function CheckoutPage() {
+function CheckoutPage({cartItems}) {
     return (<>
         <title>Checkout</title>
 

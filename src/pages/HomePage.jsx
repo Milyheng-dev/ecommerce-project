@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import './HomePage.css'
 import Header from '../conponents/Header.jsx'
 import Footer from '../conponents/Footer.jsx'
-function HomePage() {
+function HomePage({cartItems}) {
     // fetch('http://localhost:3000/api/products')
     // .then((response) => {
 
@@ -14,17 +14,11 @@ function HomePage() {
     //     console.log(data)
     // });
     const [products, setProducts] = useState([]);
-    const [cartItems, setCartItems] = useState([]);
 
     useEffect(() => {
         axios.get('/api/products')
         .then((response) => {
         setProducts(response.data);
-        });
-
-        axios.get('/api/cart-items')
-        .then((response) => {
-            setCartItems(response.data);
         });
     }, []);
 
