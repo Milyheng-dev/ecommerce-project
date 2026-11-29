@@ -1,6 +1,7 @@
 import './checkout-header.css';
 import './checkout.css';
 function CheckoutPage({cartItems}) {
+    console.log(cartItems)
     return (<>
         <title>Checkout</title>
 
@@ -15,7 +16,7 @@ function CheckoutPage({cartItems}) {
 
             <div className="checkout-header-middle-section">
             Checkout (<a className="return-to-home-link"
-                href="/">3 items</a>)
+                href="/">{cartItems} items</a>)
             </div>
 
             <div className="checkout-header-right-section">
