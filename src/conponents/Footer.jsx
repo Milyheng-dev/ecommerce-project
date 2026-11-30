@@ -9,7 +9,7 @@ const Footer = () => {
         {/* Brand */}
         <div className="footer-brand">
           <h2 className="footer-logo">
-             MuyTeuk
+            MuyTeuk
           </h2>
           <p>
             Your trusted online shopping destination.
@@ -46,7 +46,7 @@ const Footer = () => {
       <div className="footer-bottom">
         <p>
           © {new Date().getFullYear()} <b>MyTeuk.
-          All rights reserved.</b>
+            All rights reserved.</b>
         </p>
       </div>
     </footer>

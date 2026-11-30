@@ -12,9 +12,9 @@ function App() {
 
   useEffect(() => {
     axios.get('/api/cart-items')
-        .then((response) => {
-            setCartItems(response.data);
-        });
+      .then((response) => {
+        setCartItems(response.data);
+      });
   });
   return (
     <Routes>
