@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import './HomePage.css'
 import Header from '../conponents/Header.jsx'
 import Footer from '../conponents/Footer.jsx'
+import formatMoney from '../utils/formatMoney.js'
 function HomePage({ cartItems }) {
     // fetch('http://localhost:3000/api/products')
     // .then((response) => {
@@ -54,7 +55,7 @@ function HomePage({ cartItems }) {
                                     </div>
 
                                     <div className="product-price">
-                                        ${(product.priceCents / 100).toFixed(2)}
+                                        ${formatMoney(product.priceCents)}
                                     </div>
 
                                     <div className="product-quantity-container">
