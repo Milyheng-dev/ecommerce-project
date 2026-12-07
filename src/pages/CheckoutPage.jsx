@@ -1,7 +1,20 @@
 import './checkout-header.css';
 import './checkout.css';
+import { useState, useEffect } from 'react';
 import formatMoney from '../utils/formatMoney.js'
+import axios from 'axios';
+import dayjs from 'dayjs';
 function CheckoutPage({ cartItems }) {
+
+    const [deliveryOptions, setDeliveryOptions] = useState([]);
+
+    useEffect(() => {
+        axios.get('/api/delivery-options?expand=estimatedDeliveryTime')
+            .then((response) => {
+                setDeliveryOptions(response.data);
+            });
+    }, []);
+
     return (<>
         <title>Checkout</title>
 
@@ -16,7 +29,7 @@ function CheckoutPage({ cartItems }) {
 
                 <div className="checkout-header-middle-section">
                     Checkout (<a className="return-to-home-link"
-                        href="/">{cartItems} items</a>)
+                        href="/">{cartItems.length} items</a>)
                 </div>
 
                 <div className="checkout-header-right-section">
@@ -30,27 +43,27 @@ function CheckoutPage({ cartItems }) {
 
             <div className="checkout-grid">
                 <div className="order-summary">
-                    {cartItems.map((cardItem) => {
+                    {cartItems.map((cartItem) => {
                         return (
-                            <div key={cardItem.id} className="cart-item-container">
+                            <div key={cartItem.id} className="cart-item-container">
                                 <div className="delivery-date">
                                     Delivery date: Tuesday, June 21
                                 </div>
 
                                 <div className="cart-item-details-grid">
                                     <img className="product-image"
-                                        src="{cartItems.product.image}" />
+                                        src={cartItem.image} />
 
                                     <div className="cart-item-details">
                                         <div className="product-name">
-                                            {cartItems.product.name}
+                                            {cartItem.name}
                                         </div>
                                         <div className="product-price">
-                                            {formatMoney(cartItems.product.priceCents)}
+                                            {formatMoney(cartItem.priceCents)}
                                         </div>
                                         <div className="product-quantity">
                                             <span>
-                                                Quantity: <span className="quantity-label">{cartItems.quantity}</span>
+                                                Quantity: <span className="quantity-label">{cartItem.quantity}</span>
                                             </span>
                                             <span className="update-quantity-link link-primary">
                                                 Update
@@ -65,88 +78,71 @@ function CheckoutPage({ cartItems }) {
                                         <div className="delivery-options-title">
                                             Choose a delivery option:
                                         </div>
-                                        <div className="delivery-option">
-                                            <input type="radio" checked
-                                                className="delivery-option-input"
-                                                name="delivery-option-1" />
-                                            <div>
-                                                <div className="delivery-option-date">
-                                                    Tuesday, June 21
+                                        {deliveryOptions.map((option) => {
+                                            let priceString = 'FREE Shipping';
+
+                                            if (option.priceCents > 0) {
+                                                priceString = `${formatMoney(option.priceCents)} - Shipping`;
+                                            };
+                                            return (
+                                                <div key={option.id} className="delivery-option">
+                                                    <input type="radio" checked
+                                                        className="delivery-option-input"
+                                                        name="delivery-option-1" />
+                                                    <div>
+                                                        <div className="delivery-option-date">
+                                                            {dayjs(option.estimatedDeliveryTimeMs).format('dddd, MMMM D')}
+                                                        </div>
+                                                        <div className="delivery-option-price">
+                                                            {priceString}
+                                                        </div>
+                                                    </div>
                                                 </div>
-                                                <div className="delivery-option-price">
-                                                    FREE Shipping
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div className="delivery-option">
-                                            <input type="radio"
-                                                className="delivery-option-input"
-                                                name="delivery-option-1" />
-                                            <div>
-                                                <div className="delivery-option-date">
-                                                    Wednesday, June 15
-                                                </div>
-                                                <div className="delivery-option-price">
-                                                    $4.99 - Shipping
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div className="delivery-option">
-                                            <input type="radio"
-                                                className="delivery-option-input"
-                                                name="delivery-option-1" />
-                                            <div>
-                                                <div className="delivery-option-date">
-                                                    Monday, June 13
-                                                </div>
-                                                <div className="delivery-option-price">
-                                                    $9.99 - Shipping
-                                                </div>
-                                            </div>
-                                        </div>
+                                            );
+                                        })}
                                     </div>
                                 </div>
                             </div>
-                        );
+                );
                     })}
+            </div>
+
+            <div className="payment-summary">
+                <div className="payment-summary-title">
+                    Payment Summary
                 </div>
 
-                <div className="payment-summary">
-                    <div className="payment-summary-title">
-                        Payment Summary
-                    </div>
-
-                    <div className="payment-summary-row">
-                        <div>Items (3):</div>
-                        <div className="payment-summary-money">$42.75</div>
-                    </div>
-
-                    <div className="payment-summary-row">
-                        <div>Shipping &amp; handling:</div>
-                        <div className="payment-summary-money">$4.99</div>
-                    </div>
-
-                    <div className="payment-summary-row subtotal-row">
-                        <div>Total before tax:</div>
-                        <div className="payment-summary-money">$47.74</div>
-                    </div>
-
-                    <div className="payment-summary-row">
-                        <div>Estimated tax (10%):</div>
-                        <div className="payment-summary-money">$4.77</div>
-                    </div>
-
-                    <div className="payment-summary-row total-row">
-                        <div>Order total:</div>
-                        <div className="payment-summary-money">$52.51</div>
-                    </div>
-
-                    <button className="place-order-button button-primary">
-                        Place your order
-                    </button>
+                <div className="payment-summary-row">
+                    <div>Items (3):</div>
+                    <div className="payment-summary-money">$42.75</div>
                 </div>
+
+                <div className="payment-summary-row">
+                    <div>Shipping &amp; handling:</div>
+                    <div className="payment-summary-money">$4.99</div>
+                </div>
+
+                <div className="payment-summary-row subtotal-row">
+                    <div>Total before tax:</div>
+                    <div className="payment-summary-money">$47.74</div>
+                </div>
+
+                <div className="payment-summary-row">
+                    <div>Estimated tax (10%):</div>
+                    <div className="payment-summary-money">$4.77</div>
+                </div>
+
+                <div className="payment-summary-row total-row">
+                    <div>Order total:</div>
+                    <div className="payment-summary-money">$52.51</div>
+                </div>
+
+                <button className="place-order-button button-primary">
+                    Place your order
+                </button>
             </div>
         </div>
+    </div >
     </>);
 }
 

@@ -5,15 +5,15 @@ const Footer = () => {
   return (
     <footer className="footer background-image">
       <div className="footer-container">
-
         {/* Brand */}
         <div className="footer-brand">
-          <h2 className="footer-logo">
-            MuyTeuk
-          </h2>
+          <img
+            className="footer-logo"
+            src="https://ik.imagekit.io/dfg52xsnm/Image-project/logo/Glossy%20Blue%20Mascot%20and%20Wordmark.png"
+          />
           <p>
-            Your trusted online shopping destination.
-            Discover great products at great prices.
+            Your trusted online shopping destination. Discover great products at
+            great prices.
           </p>
         </div>
 
@@ -40,13 +40,15 @@ const Footer = () => {
           <p>Phone: +855 9696084</p>
           <p>Location: Phnom Penh, Cambodia</p>
         </div>
-
       </div>
 
       <div className="footer-bottom">
-        <p>
-          © {new Date().getFullYear()} <b>MyTeuk.
-            All rights reserved.</b>
+        <img
+          className="img-text-logo"
+          src="https://ik.imagekit.io/dfg52xsnm/Image-project/logo/Glossy%20Blue%20Mascot%20and%20Wordmark(1).png"
+        />
+        <p className="copyright-text">
+          © {new Date().getFullYear()} <b>MyTeuk. All rights reserved.</b>
         </p>
       </div>
     </footer>

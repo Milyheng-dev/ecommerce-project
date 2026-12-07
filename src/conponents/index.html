@@ -1,0 +1,2885 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MuyTeuk — Explore Products</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0d9e40008ecb051a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#007EFC',
+        'sky-blue': '#00A9FB',
+        'light-cyan-blue': '#00BFFC',
+        'deep-blue': '#0074FC',
+        'medium-blue': '#0087FA',
+        'banner-ice': '#EDF0FF',
+        'on-banner-ice': '#181B23',
+        'footer-navy': '#002E6B',
+        'on-footer-navy': '#FFFFFF',
+        'light-primary': '#0057C1',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#006FF1',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#415D97',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D8E2FF',
+        'light-on-secondary-container': '#002E6B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#181B23',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#181B23',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#ECEDF9',
+        'light-surface-container-high': '#E6E7F3',
+        'light-on-surface-variant': '#414755',
+        'light-outline': '#727786',
+        'light-outline-variant': '#E0E2ED',
+        'dark-primary': '#AEC6FF',
+        'dark-on-primary': '#002E6B',
+        'dark-primary-container': '#006FF1',
+        'dark-on-primary-container': '#FEFCFF',
+        'dark-secondary': '#AEC6FF',
+        'dark-on-secondary': '#0A2E66',
+        'dark-secondary-container': '#28457E',
+        'dark-on-secondary-container': '#D8E2FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#10131B',
+        'dark-on-background': '#E0E2ED',
+        'dark-surface': '#10131B',
+        'dark-on-surface': '#E0E2ED',
+        'dark-surface-container-low': '#181B23',
+        'dark-surface-container': '#1C1F28',
+        'dark-surface-container-high': '#272A32',
+        'dark-on-surface-variant': '#C1C6D7',
+        'dark-outline': '#8B90A1',
+        'dark-outline-variant': '#414755',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Khmer:wght@400;600&amp;family=Red+Hat+Display:wght@500;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="root" class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen"></div>
+
+  <script data-stitch-original-script="c19315b96628a175===../../images/prod_socks.jpg|||0be2833bf4de6029===../../images/prod_basketball.jpg|||471fda99d966d00c===../../images/prod_tshirt.jpg|||35aa704cf3c32d8e===../../images/prod_toaster.jpg|||4a351ee8c18b4ab5===../../images/prod_plates.jpg|||06f1209df15ffd79===../../images/prod_cookware.jpg|||a91f1183bc44a565===../../images/prod_sweatshirt.jpg|||a841aa95390f5cec===../../images/prod_towels.jpg|||baf135755ef73bed===../../images/prod_bowls.jpg|||de684e5c52b1d972===../../images/prod_paper_towels.jpg|||acc1f04ab0da9aaf===../../images/prod_headphones.jpg|||211949d9ea845d9f===../../images/prod_laptop.jpg|||ec937192eb96bae5===../../images/prod_helmet.jpg|||977eff2e506a252f===../../images/prod_skincare.jpg|||31cd14e8d681a8f1===../../images/prod_backpack.jpg|||897780d0507d505a===../../images/prod_espresso.jpg|||8e1a80486db4a997===../../images/logo.webp|||1abf45d127c4ed96===../../uploads/photo_2026-12-02_20-32-05-583189.jpg|||35aa704cf3c32d8e===../../images/prod_toaster.jpg|||f3ef3e51c76c66b0===../../images/footer_landscape.jpg">
+    (function () {
+      const e = React.createElement;
+      const { useState, useMemo } = React;
+
+      const CATEGORIES = [
+        {
+          id: 'all',
+          name: 'All Products',
+          khmer: 'ទាំងអស់',
+          icon: 'apps',
+          subCategories: [],
+        },
+        {
+          id: 'electronics',
+          name: 'Electronics',
+          khmer: 'អេឡិចត្រូនិក',
+          icon: 'devices',
+          subCategories: ['Phones', 'Tablets', 'Laptops', 'Computers', 'Cameras', 'Audio & Headphones', 'Gaming & Consoles', 'TVs'],
+        },
+        {
+          id: 'vehicles',
+          name: 'Vehicles',
+          khmer: 'យានយន្ត',
+          icon: 'directions_car',
+          subCategories: ['Motorbikes', 'Cars', 'Bicycles', 'Tuk-tuks', 'Parts & Accessories'],
+        },
+        {
+          id: 'home-living',
+          name: 'Home & Living',
+          khmer: 'ផ្ទះ និងការរស់នៅ',
+          icon: 'chair',
+          subCategories: ['Furniture', 'Home Appliances', 'Kitchenware', 'Home Decor'],
+        },
+        {
+          id: 'fashion',
+          name: 'Fashion',
+          khmer: 'ម៉ូត',
+          icon: 'checkroom',
+          subCategories: ['Clothes', 'Shoes', 'Bags', 'Watches', 'Jewelry'],
+        },
+        {
+          id: 'beauty-health',
+          name: 'Beauty & Health',
+          khmer: 'សម្អាង និងសុខភាព',
+          icon: 'spa',
+          subCategories: ['Skincare', 'Makeup', 'Supplements', 'Health Devices'],
+        },
+        {
+          id: 'baby-kids',
+          name: 'Baby & Kids',
+          khmer: 'ទារក និងកុមារ',
+          icon: 'child_care',
+          subCategories: ['Strollers', 'Toys', 'Kids Clothes', 'School Uniforms'],
+        },
+        {
+          id: 'sports-hobbies',
+          name: 'Sports & Hobbies',
+          khmer: 'កីឡា និងចំណូលចិត្ត',
+          icon: 'sports_basketball',
+          subCategories: ['Fitness Equipment', 'Sports Gear', 'Musical Instruments', 'Fishing', 'Collectibles'],
+        },
+        {
+          id: 'books-education',
+          name: 'Books & Education',
+          khmer: 'សៀវភៅ និងការសិក្សា',
+          icon: 'menu_book',
+          subCategories: ['Textbooks', 'Stationery', 'School Bags', 'Study Materials'],
+        },
+        {
+          id: 'business-tools',
+          name: 'Business & Tools',
+          khmer: 'អាជីវកម្ម និងឧបករណ៍',
+          icon: 'construction',
+          subCategories: ['Shop, Cafe & Restaurant Equipment', 'Power Tools', 'Construction Materials', 'Farm Tools'],
+        },
+        {
+          id: 'others',
+          name: 'Others',
+          khmer: 'ផ្សេងៗ',
+          icon: 'category',
+          subCategories: ['Pets', 'Food & Agriculture', 'Free / Give Away', 'Bulk Lots', 'Anything else'],
+        },
+      ];
+
+      const PRODUCTS = [
+        {
+          id: 'socks-6-pack',
+          title: 'Black and Gray Athletic Cotton Socks - 6 Pairs',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCKm-iBPyfGbaKVwuQ6XLIorgPjuQrPkxaWH1F2OOOf50PUTmQmGilZPJFTQGBfH9W_4BLhnUHPaGyK_2sZihG8yMltuOU7USOXyLeKHfkkGiMlBkfdnPZ5LYo7_RdD4fcxZ3H_4bWS4POd-b7BXtMw8roSrEmOMiK6bk-tF7aleqjrPVn2SG-t3NdR_eXlx7HeAxv-YZXUMJGlPDOlK_1CUWyT_6detO5u__qlVtHL5YYNjg',
+          rating: 4.5,
+          reviews: 87,
+          price: 10.90,
+          quality: 'New',
+          seller: 'Sokha Meas',
+          sellerInitials: 'SM',
+          postedAt: '1h',
+          status: 'available',
+          category: 'fashion',
+          subCategory: 'Clothes',
+        },
+        {
+          id: 'basketball-intermediate',
+          title: 'Intermediate Size Basketball',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAuNdQl4kSPofVFeDSrUwgzY_tdEODq-_xiSYYaaXE3U0B3JMHlMAiUFiv8DQa6he-bDOLmrNvglqd5uAAE-6dHhG_JHwuPj5Z5p5pTxUD0e18wHc9QIb3HJ2Os0QOd2Q9XLf14J5Q6XXCHufd3hGtRg5pj1IGPQpAgmQBOzsh10xDZ2pJJHO3DWARVTsZdwKXEaS-udOzUFX7c04rrSjlIbxiczWEN0MuFBPlXLFSx7bNOWRttTwBq0Q',
+          rating: 4.0,
+          reviews: 127,
+          price: 20.95,
+          quality: 'Like New',
+          seller: 'Khmer Sports Hub',
+          sellerInitials: 'KS',
+          postedAt: '2h',
+          status: 'available',
+          category: 'sports-hobbies',
+          subCategory: 'Sports Gear',
+        },
+        {
+          id: 'cotton-tshirt-2pack',
+          title: 'Adults Plain Cotton T-Shirt - 2 Pack',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrC9J5rFhBvaqPolCoZolgJeRQuZzZJaA8XP0XzNJ6uXuROj_4o-0vDZPP3eXMA7GP8Js2GtNUkKnjn4yW1SirXiTuLrDSGCm15-L-yCQkU-HNeudpbDVEr9fIYy_BPSOuo2FlodwbgM0H14eZMZZI6LEx7mxxF3E2bg8CbFDPkFEDLWii-JoiYo5WGvoMgadzcieK4XQnOXAJ_UYcfxxrcNH-uBUiyMxRPDjnSF1uWNdCrnMDo',
+          rating: 4.5,
+          reviews: 56,
+          price: 0,
+          quality: 'New',
+          seller: 'Dara Chan',
+          sellerInitials: 'DC',
+          postedAt: '3h',
+          status: 'free',
+          category: 'fashion',
+          subCategory: 'Clothes',
+        },
+        {
+          id: 'toaster-2-slot',
+          title: '2 Slot Toaster - White',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBVYrYIJtdSL5j0TdD8L1riw-0WbtgHNq6c7RQFIMlf0D4LCpUY0PS8_RoRf-stqTY-57ZXQ8YbOxVN1RAGxiwDo-1qhecs2ia-doql5JT6zbANQ_o6OCRDGib4RhEhQm7CS91KQekAHMAWcHbYYykrg6q752vnOyuJEjI-BiqfmU6QSaoPAbwDhh4EsyEXt3Tsy5G7F05v-c_ZwJ4EWDOFp3fImo6TD2Esnp1KLfcMXumCzs7Z',
+          rating: 5.0,
+          reviews: 2197,
+          price: 18.99,
+          quality: 'New',
+          seller: 'Phnom Penh Home',
+          sellerInitials: 'PP',
+          postedAt: '5h',
+          status: 'available',
+          category: 'home-living',
+          subCategory: 'Home Appliances',
+        },
+        {
+          id: 'dinner-plate-set',
+          title: '6 Piece White Dinner Plate and Cutlery Set',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrANQ4J-T_90K3K9CuwDdm1V9aXrRirO_ZUXw-Y-O2GX27rekvJ0b1M8X47_wPixA2Emt5g657iFpv-O7GJpqGmd2MQ8xjKvxMgv4Eu07tloy7mWBVqHv7_xZGFMxfMnSBa98NE1mTasuIu4u23ztL3kgmMgmvRwun6c13KGCiONuIAPHW99e6ZXgrXdcsWnMiNM25vC9O7PB6Ajn2_ZdnveJ6Bi8eOytPp2XRXMu00iKAACEXs',
+          rating: 4.5,
+          reviews: 37,
+          price: 20.67,
+          quality: 'Like New',
+          seller: 'Bopha Kitchen',
+          sellerInitials: 'BK',
+          postedAt: '6h',
+          status: 'sold',
+          category: 'home-living',
+          subCategory: 'Kitchenware',
+        },
+        {
+          id: 'cookware-pot-set',
+          title: 'Stainless Steel Cookware Pot Set - 6 Piece',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCs5AR_QsXnn7M3HljhoqlKXXuGvhIwLyfwz40QgkZP-D1nPM-tBinznY7_4hZ-M5oiAy0y6P2a5J4jfzegl-fppcKC38l3PfbXwzZ8gNm2jpO2K6WdBREA9HP3ky8t8vaS4deObpKX3woDKGMSiUyXqQkL2w41JwyP260_WmGJVQVQgmb8t_IYtloDkC8nxD7vMeC1Cw2bUIQYiYDO6SqOyZ4FWYW8aFE73W15yymLjssxCxOtcQ',
+          rating: 4.5,
+          reviews: 175,
+          price: 34.99,
+          quality: 'New',
+          seller: 'Phnom Penh Home',
+          sellerInitials: 'PP',
+          postedAt: '8h',
+          status: 'available',
+          category: 'home-living',
+          subCategory: 'Kitchenware',
+        },
+        {
+          id: 'fleece-sweatshirt-gray',
+          title: "Women's Fleece Pullover Sweatshirt - Gray",
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrD7ZOx6KErW_m-jlmaCVt31uoXHY7B2bXWPXXdFJNHhaemFA_Z41JOk-lMs8mix0IOu8zhVgcOB1-nK2TudnDsaVa5k_ZHaocXmQAH9FanycBYrF0HHiNdvKj0eo6Nh_41558Qu60j7e72KHkwCR-5MQ2fs3-IL8G5Vwh1yvD1Q7QsBWYdsvAlzh81ce-xlPKod_BXkaIUzyhjqDZqMCj0m-2wEL1GqS35_B3SkoUEQvkQBUKCzxUfZgw',
+          rating: 4.5,
+          reviews: 317,
+          price: 24.00,
+          quality: 'New',
+          seller: 'Vanna Style',
+          sellerInitials: 'VS',
+          postedAt: '10h',
+          status: 'available',
+          category: 'fashion',
+          subCategory: 'Clothes',
+        },
+        {
+          id: 'luxury-bath-towels',
+          title: 'Cotton Bath Towels - White',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAqq3FBLfvl2UBtXFTbaSgD9fqyAsvPKBbK8YKxSG57onTpyXmdZgl4ssDMZUyP81Am_yMdDYmQC_Y7DtpvDrAmuTKgZ3gQlJuvb3j6X8y9pGiWHJK96DPRA7-UeSFQQSV9OCdc7auRewV9kVE_PVRlK1BS0fWwn7f_BWTDLlFuMet2q9TRk_azwFKDgO6-_7JAK9z-qhaH9hxejpegBg9KovLYaEVFGAI_KncGoIKN77OA5vU',
+          rating: 4.5,
+          reviews: 144,
+          price: 16.50,
+          quality: 'New',
+          seller: 'Phnom Penh Home',
+          sellerInitials: 'PP',
+          postedAt: '12h',
+          status: 'available',
+          category: 'home-living',
+          subCategory: 'Home Decor',
+        },
+        {
+          id: 'artistic-bowl-plate-set',
+          title: 'Artistic Bowl and Plate Set - 6 Pieces',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAM99oSbucb-LmPDbRF_HHcsiiUjsx4e4HWHExB9qBHgmv8NEj-zm5IYn10BvGgXhIO5g2Q2k273FJsVl8VjSc93pT0e6VcwGsYv78ItmmFOURt8JY5V2pYuSRP78eEgfnyt0RF_aDmI-yxVSz5xB95juO9pwcF5lljYDgHOVetV1J_0IxrpQUXgqWHkYDX-tPXRbkjBHL3bouKy6LcRyH0qhwXWTpbvsSY4k3Zr4P-PyLvGQ',
+          rating: 4.5,
+          reviews: 679,
+          price: 38.99,
+          quality: 'New',
+          seller: 'Bopha Kitchen',
+          sellerInitials: 'BK',
+          postedAt: '1d',
+          status: 'available',
+          category: 'home-living',
+          subCategory: 'Kitchenware',
+        },
+        {
+          id: 'kitchen-paper-towels',
+          title: '2-Ply Kitchen Paper Towels - 8 Pack',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCramDqjyKRE1kibtoYQdng8NW3cEpbQwzXYK9Bv8GHb64Gy53bbW5ZpOvaRwc796Fetzttb1FJHX7mLeSDVjL8RsdRtogwjsmh3qDvr9_XgTX_LnaABBGTZroqyXUpWMvirQPpAphZuLv5_5VDLRNcEOzdmCO-oug9y-vqMWyggckR5uLCzc1zlxsaow6-gz9kR8r7n61TGV3MpIvqtAxLscJuPmyMYJDBKmpUUn6zD1shoUQt1iF6lt8',
+          rating: 4.5,
+          reviews: 1045,
+          price: 18.99,
+          quality: 'New',
+          seller: 'Sokha Meas',
+          sellerInitials: 'SM',
+          postedAt: '1d',
+          status: 'available',
+          category: 'home-living',
+          subCategory: 'Kitchenware',
+        },
+        {
+          id: 'wireless-headphones',
+          title: 'Wireless Noise-Canceling Headphones',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDG8iJd-qkLY0sU4qeoZ8LJpEtpoPhymOeTKulK4lAqT3a4aRug3XQFCI_WxAA-RgPOrdwwTCijJ88aJQD7IbXWRWv6toYnTkFOjV3PLuoDGzxldHieDOAdWADzbT1RKLjlQ4vnO8u9kjAnE14d04mIhgYEw4c02-UOVqTLqipjJRmDxDcnqYgCoYhUDyGYXCPQQ6jsXZyvhT9O3If1Jh637OHMuJHE-QrBY4M6h6l-bHp3fFc1qoqe1A',
+          rating: 4.5,
+          reviews: 412,
+          price: 59.99,
+          quality: 'Like New',
+          seller: 'Kampuchea Tech',
+          sellerInitials: 'KT',
+          postedAt: '2d',
+          status: 'available',
+          category: 'electronics',
+          subCategory: 'Audio & Headphones',
+        },
+        {
+          id: 'ultrabook-laptop-14',
+          title: 'Slim 14-Inch Ultrabook Laptop - Silver',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDDNqIIIzfhUhL62cedk59DSDtGmuhEsHs08V5YAuX06t-El6N5wPic1WSV-laIynMC4otICkfZgWC8j2gw_ENX6Tr3zO9MhSjBCzBERi8HLqAq-BZ9tv4NMqQdATzky0et8-1MnxIlm910I6b8oLK0EuU42jbZ4N-OrDxOiLXwgNvywQRQgMeiz6LTz_K88YtjdpbRZFH5b0Jf3FR3j0_tHy0uuLZ8AEkRusg0GMkOKJTsDdI',
+          rating: 5.0,
+          reviews: 89,
+          price: 549.00,
+          quality: 'Good',
+          seller: 'Kampuchea Tech',
+          sellerInitials: 'KT',
+          postedAt: '2d',
+          status: 'available',
+          category: 'electronics',
+          subCategory: 'Laptops',
+        },
+        {
+          id: 'motorbike-helmet-blue',
+          title: 'Urban Motorbike Helmet - Matte Blue',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCePbbKN1Wok0Il7G39Ce46QIdApJQ-TXlBUs7SAfEtUpiBB8qO0U1C8Upa5DE_1hyXHc3yFMPdzSfzhC_B0w5mYnlPdABMBHiPisT4ujPCwjQXR4DX_dkFxyLFGXe2AcTGdqesNRodw9eKWAUuBdjA4T2IThl_ogTdg4HPqYHTWkG0baHIqj4fMvy_1O2lZ4tWcvymmPSj35bDF6OdfSHVbzK1NmookMELBLYC__y5RZGWYxM',
+          rating: 4.5,
+          reviews: 204,
+          price: 36.50,
+          quality: 'New',
+          seller: 'Mekong Moto',
+          sellerInitials: 'MM',
+          postedAt: '3d',
+          status: 'available',
+          category: 'vehicles',
+          subCategory: 'Parts & Accessories',
+        },
+        {
+          id: 'skincare-serum-set',
+          title: 'Hydrating Facial Serum Set',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB4EdUZWow6wcZEe7hn7cIUxe7lLV2M3-J98clgRkgqbLJVT1nsCcKBIqjLAZVO3K-Lv84mfiL0sRH_QVNwjPJxyKruiFCVu4Kni3MG7wdd54l-Wlnke2IlcDs5KhLYW1ZshYBcx5ytBZ_0-DwXKb2uPBmSb5Rj6yJPl3DiOLKVueQEFwYCxAfCkIs9l1k7q-7Uewq0Iy77wie4Kuo2V7GULXOkXHsDRv1uEs-aJ2RcKsKFZYNJ',
+          rating: 4.5,
+          reviews: 328,
+          price: 24.90,
+          quality: 'New',
+          seller: 'Vanna Style',
+          sellerInitials: 'VS',
+          postedAt: '3d',
+          status: 'available',
+          category: 'beauty-health',
+          subCategory: 'Skincare',
+        },
+        {
+          id: 'canvas-school-backpack',
+          title: 'Canvas School Backpack',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrC1R5kgnypY5ooKxU6wRIZyyrZxnmn-fDc_7jUDkwyXuEOmtV9LXhsxvQsMRM03FpRN9VechjtiwfOSmgScQw130SAxMG_0lDi6A9ixA-rDcu-iDOZEt7-K-PND4OZvAkY74rVlt7smvERZTYn-p-Lk1pks38ZEs-BCu_Vsthr_Bt3MRL6o6XcDT7PvP4qXGPY528OrtHfGZohCdjoQ1dXN2NHrYPQUK7kEbjbP0ZRqAukpEOTWzg',
+          rating: 4.5,
+          reviews: 156,
+          price: 22.50,
+          quality: 'New',
+          seller: 'Dara Chan',
+          sellerInitials: 'DC',
+          postedAt: '4d',
+          status: 'available',
+          category: 'books-education',
+          subCategory: 'School Bags',
+        },
+        {
+          id: 'cafe-espresso-maker',
+          title: 'Cafe Espresso Maker',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAAzfcrjCB6xfTdiO4965Ftj1f3M0WA7nTGBFWTiFQqk5pbwTPzSQOHN_HRW7I83e8X6yCYhF2NaPlqAjwvpQc0HI4TnLy-wv0USxz8eR-rAQP4Op-jyhaU7VRYmr9bpwD6zwudWy7Cz8eqT8Smsq0A72o2s1bxaRDVYtCO2g-mZdxdMbGFf24Fz6r22iByc0DbAy5j5-6FfYou_mKq61rLZAPcH594Jot9XJ_U1Ksa8C4IHgMOtQ',
+          rating: 5.0,
+          reviews: 73,
+          price: 129.00,
+          quality: 'Like New',
+          seller: 'Phnom Penh Home',
+          sellerInitials: 'PP',
+          postedAt: '5d',
+          status: 'sold',
+          category: 'business-tools',
+          subCategory: 'Shop, Cafe & Restaurant Equipment',
+        },
+      ];
+
+      function Header({ searchQuery, onSearchChange, onSearchSubmit, savedCount, onOpenSaved, onOpenOrders, onOpenProfile, onGoHome }) {
+        return e(
+          'header',
+          { className: 'w-full bg-light-surface border-b border-light-outline-variant/60 sticky top-0 z-30' },
+          e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg' },
+            // Brand Logo
+            e(
+              'a',
+              {
+                href: '#top',
+                className: 'flex items-center shrink-0 hover:opacity-90 transition-opacity duration-state-change',
+              },
+              e('img', {
+                src: 'https://lh3.googleusercontent.com/aida/ALJJyrAsXxtg8-sgcApboKhll-llk9nkKKBAREukloxb6K0uRoUpdxPI-kCQRR3brv3ueRnSb_T5fC6Fr-OI-zUd-iH-ElR-asuLkzkTtZl0OJU2VlBmPjrLj7Q4yqDh44pKFN2qzfLkOV50eAY85LVICgxmVjbAOorTpb6qeegSbaFu25bwVSSIGJthMn4y6QGwuRV1TiOc97x8VEhLNs1X-nfk-FCr766mItoaqA1VujM',
+                alt: 'MuyTeuk',
+                className: 'h-9 w-auto object-contain',
+              })
+            ),
+            // Searchbar
+            e(
+              'form',
+              {
+                'data-component-id': 'searchbar-standard',
+                'data-component-type': 'searchbar',
+                'data-component-variant': 'standard',
+                role: 'search',
+                onSubmit: function (ev) {
+                  ev.preventDefault();
+                  onSearchSubmit();
+                },
+                className: 'flex items-center flex-1 max-w-xl gap-gutter-sm',
+              },
+              e('input', {
+                id: 'search-input-01',
+                type: 'search',
+                value: searchQuery,
+                onChange: function (ev) { onSearchChange(ev.target.value); },
+                'aria-label': 'Search products',
+                placeholder: 'Search',
+                className: 'flex-1 h-10 px-3 bg-light-surface border border-transparent focus:border-light-outline-variant rounded focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline',
+              }),
+              e(
+                'button',
+                {
+                  'data-component-id': 'button-icon',
+                  'data-component-type': 'button',
+                  'data-component-variant': 'icon',
+                  type: 'submit',
+                  'aria-label': 'Submit search',
+                  className: 'inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0',
+                },
+                e('span', { className: 'material-symbols-outlined text-[20px]' }, 'arrow_forward')
+              )
+            ),
+            // Right Navigation (Save & User Profile)
+            e(
+              'nav',
+              { className: 'flex items-center gap-gutter-md shrink-0', 'aria-label': 'Account and Saved' },
+              e(
+                'button',
+                {
+                  type: 'button',
+                  onClick: onOpenSaved,
+                  className: 'relative inline-flex items-center gap-1.5 font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change',
+                  'aria-label': 'Open saved items',
+                },
+                e(
+                  'span',
+                  {
+                    className: 'inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums',
+                    'data-design-text-token': 'label-sm',
+                  },
+                  String(savedCount)
+                ),
+                e('span', { 'data-design-text-token': 'label-lg' }, 'Save')
+              ),
+              e(
+                'button',
+                {
+                  type: 'button',
+                  onClick: onOpenProfile,
+                  'aria-label': 'Open user profile',
+                  className: 'inline-flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full border border-light-outline-variant/80 bg-light-surface-container-low hover:bg-light-secondary-container transition-colors duration-state-change',
+                },
+                e(
+                  'span',
+                  {
+                    className: 'w-7 h-7 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm shrink-0',
+                    'data-design-text-token': 'label-sm',
+                  },
+                  'SM'
+                ),
+                e('span', { className: 'font-label text-label-sm text-light-on-surface hidden sm:inline', 'data-design-text-token': 'label-sm' }, 'Sokha Meas')
+              )
+            )
+          )
+        );
+      }
+
+      function ExploreBanner({ resultCount, totalCount, searchQuery, activeCategory }) {
+        const showCount = searchQuery.trim() || activeCategory !== 'all';
+        return e(
+          'section',
+          { className: 'w-full pt-gutter-lg' },
+          e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg' },
+            e(
+              'div',
+              { className: 'w-full bg-banner-ice px-gutter-xl py-10 flex flex-wrap items-baseline justify-between gap-gutter-md' },
+              e(
+                'h1',
+                {
+                  'data-component-id': 'typography-display',
+                  'data-component-type': 'typography',
+                  'data-component-variant': 'display',
+                  'data-design-text-token': 'display-lg',
+                  className: 'font-display text-display-lg-mobile md:text-display-lg text-on-banner-ice text-balance',
+                },
+                'Explore Products'
+              ),
+              showCount
+                ? e(
+                    'span',
+                    { className: 'font-body text-body-sm text-on-banner-ice tabular-nums', 'data-design-text-token': 'body-sm' },
+                    'Showing ' + resultCount + ' of ' + totalCount + ' items'
+                  )
+                : null
+            )
+          )
+        );
+      }
+
+      function CategoryBar({ selectedCategory, selectedSubCategory, onSelectCategory, onSelectSubCategory }) {
+        const [catPage, setCatPage] = useState(0);
+        const tenCategories = CATEGORIES.slice(1, 11);
+        const visibleCategories = tenCategories.slice(catPage * 5, catPage * 5 + 5);
+        const activeCat = CATEGORIES.find(function (c) { return c.id === selectedCategory; }) || CATEGORIES[0];
+
+        return e(
+          'nav',
+          { 'aria-label': 'Product Categories', className: 'w-full py-gutter-md' },
+          e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg' },
+            e(
+              'div',
+              { className: 'rounded-xl bg-light-surface border border-light-outline-variant/60 shadow-sm px-gutter-lg py-3 flex flex-col gap-3' },
+              e(
+                'div',
+                { className: 'flex items-center justify-between gap-4' },
+                e(
+                  'div',
+                  { className: 'flex-1 grid grid-cols-2 sm:grid-cols-5 items-center gap-2' },
+                  visibleCategories.map(function (cat) {
+                    const isActive = cat.id === selectedCategory;
+                    return e(
+                      'button',
+                      {
+                        key: cat.id,
+                        type: 'button',
+                        onClick: function () {
+                          if (isActive) {
+                            onSelectCategory('all');
+                            onSelectSubCategory('all');
+                          } else {
+                            onSelectCategory(cat.id);
+                            onSelectSubCategory('all');
+                          }
+                        },
+                        'aria-pressed': isActive ? 'true' : 'false',
+                        className: isActive
+                          ? 'inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-light-secondary-container text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change'
+                          : 'inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change ease-state-change',
+                      },
+                      e('span', { className: 'material-symbols-outlined text-[20px] shrink-0', 'aria-hidden': 'true' }, cat.icon),
+                      e('span', { className: 'truncate', 'data-design-text-token': 'label-lg' }, cat.name)
+                    );
+                  })
+                ),
+                e(
+                  'div',
+                  { className: 'flex items-center gap-2 pl-4 border-l border-light-outline-variant/60 shrink-0' },
+                  selectedCategory !== 'all'
+                    ? e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: function () {
+                            onSelectCategory('all');
+                            onSelectSubCategory('all');
+                          },
+                          className: 'px-2.5 py-1.5 rounded-lg text-light-primary hover:bg-light-secondary-container/60 font-label text-label-sm transition-colors duration-state-change',
+                        },
+                        e('span', { 'data-design-text-token': 'label-sm' }, 'All')
+                      )
+                    : null,
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: function () { setCatPage(function (p) { return p === 0 ? 1 : 0; }); },
+                      'aria-label': 'Show next 5 categories',
+                      className: 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-light-surface-container-low hover:bg-light-secondary-container text-light-on-surface font-label text-label-sm border border-light-outline-variant/70 transition-colors duration-state-change',
+                    },
+                    e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, 'refresh'),
+                    e('span', { 'data-design-text-token': 'label-sm' }, catPage === 0 ? 'Next 5' : 'Prev 5')
+                  )
+                )
+              ),
+              activeCat.subCategories.length > 0
+                ? e(
+                    'div',
+                    { className: 'flex flex-wrap items-center gap-2 pt-2.5 border-t border-light-outline-variant/60' },
+                    e(
+                      'span',
+                      {
+                        className: 'font-body text-body-sm text-light-on-surface-variant font-medium mr-1',
+                        style: { fontFamily: '"Noto Sans Khmer", "Instrument Sans", sans-serif' },
+                        'data-design-text-token': 'body-sm',
+                      },
+                      activeCat.khmer + ':'
+                    ),
+                    e(
+                      'button',
+                      {
+                        type: 'button',
+                        onClick: function () { onSelectSubCategory('all'); },
+                        className: selectedSubCategory === 'all'
+                          ? 'px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm'
+                          : 'px-3 py-1 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant/60 hover:bg-light-surface-container font-label text-label-sm',
+                      },
+                      e('span', { 'data-design-text-token': 'label-sm' }, 'All')
+                    ),
+                    activeCat.subCategories.map(function (sub) {
+                      const isSubActive = selectedSubCategory === sub;
+                      return e(
+                        'button',
+                        {
+                          key: sub,
+                          type: 'button',
+                          onClick: function () { onSelectSubCategory(sub); },
+                          className: isSubActive
+                            ? 'px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm'
+                            : 'px-3 py-1 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant/60 hover:bg-light-surface-container font-label text-label-sm',
+                        },
+                        e('span', { 'data-design-text-token': 'label-sm' }, sub)
+                      );
+                    })
+                  )
+                : null
+            )
+          )
+        );
+      }
+
+      function StarRating({ rating, reviews }) {
+        const stars = [];
+        for (let i = 1; i <= 5; i++) {
+          let iconName = 'star_outline';
+          let filled = false;
+          if (rating >= i) {
+            iconName = 'star';
+            filled = true;
+          } else if (rating >= i - 0.5) {
+            iconName = 'star_half';
+            filled = true;
+          }
+          stars.push(
+            e(
+              'span',
+              {
+                key: i,
+                className: 'material-symbols-outlined text-[18px] text-light-primary-container',
+                style: filled ? { fontVariationSettings: "'FILL' 1" } : undefined,
+                'aria-hidden': 'true',
+              },
+              iconName
+            )
+          );
+        }
+        return e(
+          'div',
+          { className: 'flex items-center gap-1.5', 'aria-label': rating + ' out of 5 stars, ' + reviews + ' reviews' },
+          e('div', { className: 'flex items-center' }, stars),
+          e(
+            'span',
+            { className: 'font-body text-body-sm text-light-primary tabular-nums', 'data-design-text-token': 'body-sm' },
+            String(reviews)
+          )
+        );
+      }
+
+      function ProductCard({ product, inCartQty, onAddToCart, onSelectProduct, onChatSeller }) {
+        const [justAdded, setJustAdded] = useState(false);
+        const isSold = product.status === 'sold';
+        const isFree = product.status === 'free' || product.price === 0;
+
+        function handleAdd() {
+          if (isSold) return;
+          onAddToCart(product, 1);
+          setJustAdded(true);
+          setTimeout(function () {
+            setJustAdded(false);
+          }, 1200);
+        }
+
+        let statusBadgeText = 'Available';
+        let statusBadgeClass = 'px-2 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm';
+        if (isSold) {
+          statusBadgeText = 'Sold';
+          statusBadgeClass = 'px-2 py-0.5 rounded bg-light-error/10 text-light-error font-label text-label-sm';
+        } else if (inCartQty > 0) {
+          statusBadgeText = 'In Cart (' + inCartQty + ')';
+          statusBadgeClass = 'px-2 py-0.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums';
+        } else if (isFree) {
+          statusBadgeText = 'Free';
+          statusBadgeClass = 'px-2 py-0.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm';
+        }
+
+        return e(
+          'article',
+          {
+            'data-component-id': 'card-action',
+            'data-component-type': 'card',
+            'data-component-variant': 'action',
+            role: 'button',
+            tabIndex: 0,
+            onClick: function () { onSelectProduct(product); },
+            onKeyDown: function (ev) {
+              if (ev.key === 'Enter' || ev.key === ' ') {
+                ev.preventDefault();
+                onSelectProduct(product);
+              }
+            },
+            'aria-label': 'View details for ' + product.title,
+            className: 'bg-light-surface border-r border-b border-light-outline-variant p-gutter-lg flex flex-col gap-3 h-full cursor-pointer hover:bg-light-surface-container-low/40 transition-colors duration-state-change',
+          },
+          // Top row: Seller profile & Cart/Availability status
+          e(
+            'div',
+            { className: 'flex items-center justify-between gap-2 pb-2 border-b border-light-outline-variant/60' },
+            e(
+              'div',
+              { className: 'flex items-center gap-2 min-w-0' },
+              e(
+                'span',
+                { className: 'w-7 h-7 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-sm shrink-0', 'data-design-text-token': 'label-sm' },
+                product.sellerInitials || 'MT'
+              ),
+              e(
+                'div',
+                { className: 'flex flex-col min-w-0 leading-tight' },
+                e(
+                  'span',
+                  { className: 'font-label text-label-md text-light-on-surface truncate', 'data-design-text-token': 'label-md' },
+                  product.seller || 'MuyTeuk Seller'
+                ),
+                e(
+                  'div',
+                  { className: 'flex items-center gap-1 font-body text-body-sm text-light-on-surface-variant' },
+                  e('span', { className: 'tabular-nums', 'data-design-text-token': 'body-sm' }, product.postedAt || '1h'),
+                  e('span', { 'aria-hidden': 'true' }, '·'),
+                  e('span', { className: 'material-symbols-outlined text-[13px]', 'aria-hidden': 'true' }, 'public')
+                )
+              )
+            ),
+            e(
+              'span',
+              { className: statusBadgeClass + ' shrink-0', 'data-design-text-token': 'label-sm' },
+              statusBadgeText
+            )
+          ),
+          e(
+            'div',
+            { className: 'w-full h-44 rounded-md overflow-hidden bg-light-surface-container-low' },
+            e('img', {
+              src: product.image,
+              alt: product.title,
+              className: isSold ? 'w-full h-full object-cover opacity-50' : 'w-full h-full object-cover',
+            })
+          ),
+          e(
+            'header',
+            { className: 'flex flex-col gap-1.5' },
+            e(
+              'h3',
+              {
+                className: 'text-left font-body text-body-md text-light-on-surface min-h-[40px] text-pretty',
+                'data-design-text-token': 'body-md',
+              },
+              product.title
+            ),
+            e(StarRating, { rating: product.rating, reviews: product.reviews }),
+            e(
+              'p',
+              {
+                className: isFree
+                  ? 'font-title text-title-md text-light-primary tabular-nums'
+                  : 'font-title text-title-md text-light-on-surface tabular-nums',
+                'data-design-text-token': 'title-md',
+              },
+              isFree ? 'Free' : '$' + product.price.toFixed(2)
+            )
+          )
+        );
+      }
+
+      function FeaturedScrollRow({ products, onAddToCart, onSelectProduct }) {
+        const scrollRef = React.useRef(null);
+
+        function scrollByAmount(amount) {
+          if (scrollRef.current) {
+            scrollRef.current.scrollBy({ left: amount, behavior: 'smooth' });
+          }
+        }
+
+        return e(
+          'section',
+          { 'aria-label': 'Featured Scrollable Cards', className: 'w-full pb-gutter-lg' },
+          e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg flex flex-col gap-gutter-sm' },
+            e(
+              'div',
+              { className: 'flex items-center justify-between' },
+              e('h2', { className: 'font-headline text-headline-md text-light-on-surface', 'data-design-text-token': 'headline-md' }, 'Trending Picks'),
+              e(
+                'div',
+                { className: 'flex items-center gap-2' },
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { scrollByAmount(-300); },
+                    'aria-label': 'Scroll cards left',
+                    className: 'w-8 h-8 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container flex items-center justify-center text-light-on-surface',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[18px]' }, 'chevron_left')
+                ),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { scrollByAmount(300); },
+                    'aria-label': 'Scroll cards right',
+                    className: 'w-8 h-8 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container flex items-center justify-center text-light-on-surface',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[18px]' }, 'chevron_right')
+                )
+              )
+            ),
+            e(
+              'div',
+              {
+                ref: scrollRef,
+                className: 'flex gap-gutter-md overflow-x-auto pb-2 snap-x snap-mandatory',
+              },
+              products.map(function (product) {
+                return e(
+                  'article',
+                  {
+                    key: 'scroll-' + product.id,
+                    role: 'button',
+                    tabIndex: 0,
+                    onClick: function () { onSelectProduct(product); },
+                    onKeyDown: function (ev) {
+                      if (ev.key === 'Enter' || ev.key === ' ') {
+                        ev.preventDefault();
+                        onSelectProduct(product);
+                      }
+                    },
+                    'aria-label': 'View details for ' + product.title,
+                    className: 'w-64 shrink-0 snap-start bg-light-surface border border-light-outline-variant rounded p-gutter-md flex flex-col gap-2 cursor-pointer hover:bg-light-surface-container-low/40 transition-colors duration-state-change',
+                  },
+                  e(
+                    'div',
+                    { className: 'w-full h-36 rounded-md overflow-hidden bg-light-surface-container-low' },
+                    e('img', { src: product.image, alt: product.title, className: 'w-full h-full object-cover' })
+                  ),
+                  e(
+                    'h3',
+                    {
+                      className: 'text-left font-body text-body-sm text-light-on-surface min-h-[36px] text-pretty',
+                      'data-design-text-token': 'body-sm',
+                    },
+                    product.title
+                  ),
+                  e('p', { className: 'font-title text-title-md text-light-primary tabular-nums', 'data-design-text-token': 'title-md' }, product.price === 0 ? 'Free' : '$' + product.price.toFixed(2))
+                );
+              })
+            )
+          )
+        );
+      }
+
+      function ProductGrid({ products, cartItems, onAddToCart, onClearSearch, onSelectProduct, onChatSeller }) {
+        if (products.length === 0) {
+          return e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg py-section text-center flex flex-col items-center gap-gutter-md' },
+            e('p', { className: 'font-body text-body-md text-light-on-surface-variant', 'data-design-text-token': 'body-md' }, 'No products matched your search.'),
+            e(
+              'button',
+              {
+                type: 'button',
+                onClick: onClearSearch,
+                className: 'px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg',
+              },
+              e('span', { 'data-design-text-token': 'label-lg' }, 'Show All Products')
+            )
+          );
+        }
+
+        return e(
+          'section',
+          { id: 'products', className: 'w-full pb-section' },
+          e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg' },
+            e(
+              'div',
+              { className: 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-stretch border-t border-l border-light-outline-variant' },
+              products.map(function (product) {
+                const cartEntry = cartItems.find(function (c) { return c.id === product.id; });
+                return e(ProductCard, {
+                  key: product.id,
+                  product: product,
+                  inCartQty: cartEntry ? cartEntry.qty : 0,
+                  onAddToCart: onAddToCart,
+                  onSelectProduct: onSelectProduct,
+                  onChatSeller: onChatSeller,
+                });
+              })
+            )
+          )
+        );
+      }
+
+      function Footer() {
+        return e(
+          'footer',
+          { className: 'w-full mt-auto pb-gutter-lg' },
+          e(
+            'div',
+            { className: 'max-w-[1140px] mx-auto px-gutter-lg' },
+            e(
+              'div',
+              { className: 'relative overflow-hidden' },
+              e('img', {
+                src: 'https://lh3.googleusercontent.com/aida/ALJJyrC3T2BT_42JwQXCmd5PM_1hfchhcV080nwAoWQMYgeHLb86JGOYfDgxcuK2rJCU2NEx5AhVtOOqVv9XiTWEf1b3eV2yl1-226t41ct2ltbQmPYELih766Rlzb_31p6g1uy9LfTxHOactJF_clQHa5aZORunt8ybZ951PhDEJX7erk1oWevfr_WOSRssicsuFiN3PEWDQWCU2KL12PsEbK4aImMmpaTJfSvkzAsilseFDuxdrcJqgAx8TCI',
+                alt: 'Illustrated Cambodian landscape',
+                className: 'w-full h-full object-cover object-bottom absolute inset-0',
+              }),
+              e('div', { className: 'absolute inset-0 bg-light-surface/60' }),
+              e(
+                'div',
+                { className: 'relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg px-gutter-xl py-12 text-light-on-surface' },
+                // Column 1
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-gutter-sm' },
+                  e('h3', { className: 'font-headline text-headline-md text-light-on-surface', 'data-design-text-token': 'headline-md' }, 'MuyTeuk'),
+                  e('p', { className: 'font-body text-body-sm text-light-on-surface max-w-prose text-pretty', 'data-design-text-token': 'body-sm' }, 'Your trusted online shopping destination. Discover great products at great prices.')
+                ),
+                // Column 2
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-gutter-sm' },
+                  e('h4', { className: 'font-title text-title-md text-light-on-surface', 'data-design-text-token': 'title-md' }, 'Quick Links'),
+                  e(
+                    'ul',
+                    { className: 'flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface' },
+                    e('li', null, e('a', { href: '#top', className: 'hover:underline' }, e('span', { 'data-design-text-token': 'body-sm' }, 'Home'))),
+                    e('li', null, e('a', { href: '#products', className: 'hover:underline' }, e('span', { 'data-design-text-token': 'body-sm' }, 'Shop'))),
+                    e('li', null, e('a', { href: '#about', className: 'hover:underline' }, e('span', { 'data-design-text-token': 'body-sm' }, 'About Us')))
+                  )
+                ),
+                // Column 3
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-gutter-sm' },
+                  e('h4', { className: 'font-title text-title-md text-light-on-surface', 'data-design-text-token': 'title-md' }, 'Customer Service'),
+                  e(
+                    'ul',
+                    { className: 'flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface' },
+                    e('li', null, e('a', { href: '#faqs', className: 'hover:underline' }, e('span', { 'data-design-text-token': 'body-sm' }, 'FAQs'))),
+                    e('li', null, e('a', { href: '#shipping', className: 'hover:underline' }, e('span', { 'data-design-text-token': 'body-sm' }, 'Shipping Information'))),
+                    e('li', null, e('a', { href: '#returns', className: 'hover:underline' }, e('span', { 'data-design-text-token': 'body-sm' }, 'Returns & Refunds')))
+                  )
+                ),
+                // Column 4
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-gutter-sm' },
+                  e('h4', { className: 'font-title text-title-md text-light-on-surface', 'data-design-text-token': 'title-md' }, 'Contact Us'),
+                  e(
+                    'ul',
+                    { className: 'flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface' },
+                    e('li', null, e('span', { 'data-design-text-token': 'body-sm' }, 'Email: muyteuk@gmail.com')),
+                    e('li', null, e('span', { 'data-design-text-token': 'body-sm' }, 'Phone: +855 9696084')),
+                    e('li', null, e('span', { 'data-design-text-token': 'body-sm' }, 'Location: Phnom Penh, Cambodia'))
+                  )
+                )
+              )
+            ),
+            e(
+              'div',
+              { className: 'w-full bg-footer-navy text-on-footer-navy py-3 px-gutter-lg text-center' },
+              e('p', { className: 'font-body text-body-sm text-on-footer-navy', 'data-design-text-token': 'body-sm' }, '© 2026 MuyTeuk. All rights reserved.')
+            )
+          )
+        );
+      }
+
+      function BottomNavbar({ activeTab, onSelectTab }) {
+        const navItems = [
+          { id: 'home', label: 'Home', icon: 'home' },
+          { id: 'search', label: 'Search', icon: 'search' },
+          { id: 'post', label: 'Post', icon: 'add_circle', isPrimary: true },
+          { id: 'chat', label: 'Chat', icon: 'chat_bubble' },
+          { id: 'profile', label: 'Profile', icon: 'person' },
+        ];
+
+        return e(
+          'nav',
+          {
+            'aria-label': 'Bottom Navigation',
+            className: 'fixed bottom-5 inset-x-0 z-40 flex justify-center px-gutter-md pointer-events-none',
+          },
+          e(
+            'div',
+            { className: 'pointer-events-auto w-full max-w-md h-16 px-gutter-md rounded-full bg-light-surface/95 backdrop-blur-md border border-light-outline-variant shadow-lg grid grid-cols-5 items-center' },
+            navItems.map(function (item) {
+              const isActive = activeTab === item.id;
+              if (item.isPrimary) {
+                return e(
+                  'button',
+                  {
+                    key: item.id,
+                    type: 'button',
+                    onClick: function () { onSelectTab(item.id); },
+                    'aria-current': isActive ? 'page' : undefined,
+                    className: 'flex flex-col items-center justify-center gap-0.5 py-1 group',
+                  },
+                  e(
+                    'span',
+                    {
+                      className: 'inline-flex items-center justify-center w-10 h-7 rounded-full bg-light-primary text-light-on-primary group-hover:bg-light-primary-container transition-colors duration-state-change ease-state-change',
+                    },
+                    e('span', { className: 'material-symbols-outlined text-[20px]', style: { fontVariationSettings: "'FILL' 1" }, 'aria-hidden': 'true' }, item.icon)
+                  ),
+                  e(
+                    'span',
+                    {
+                      className: isActive
+                        ? 'font-label text-label-sm text-light-primary'
+                        : 'font-label text-label-sm text-light-on-surface-variant',
+                      'data-design-text-token': 'label-sm',
+                    },
+                    item.label
+                  )
+                );
+              }
+              return e(
+                'button',
+                {
+                  key: item.id,
+                  type: 'button',
+                  onClick: function () { onSelectTab(item.id); },
+                  'aria-current': isActive ? 'page' : undefined,
+                  className: isActive
+                    ? 'flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary transition-colors duration-state-change ease-state-change'
+                    : 'flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change',
+                },
+                e(
+                  'span',
+                  {
+                    className: 'material-symbols-outlined text-[22px]',
+                    style: isActive ? { fontVariationSettings: "'FILL' 1" } : undefined,
+                    'aria-hidden': 'true',
+                  },
+                  item.icon
+                ),
+                e('span', { className: 'font-label text-label-sm', 'data-design-text-token': 'label-sm' }, item.label)
+              );
+            })
+          )
+        );
+      }
+
+      function ProductDetailView({ product, isSaved, onToggleSave, isFollowing, onToggleFollow, onSelectSeller, onClose, onAddToCart, onBuyNow, onChatSeller, onSelectCategory }) {
+        const [liked, setLiked] = useState(false);
+        const [likeCount, setLikeCount] = useState(12);
+        const [expandedDesc, setExpandedDesc] = useState(false);
+        const [activeThumb, setActiveThumb] = useState(0);
+        const [addedFeedback, setAddedFeedback] = useState(false);
+        const [copiedLink, setCopiedLink] = useState(false);
+        const saved = Boolean(isSaved);
+
+        if (!product) return null;
+
+        const isSold = product.status === 'sold';
+        const isFree = product.status === 'free' || product.price === 0;
+        const cat = CATEGORIES.find(function (c) { return c.id === product.category; });
+        const thumbs = [product.image, product.image, product.image, product.image];
+        const shareUrl = 'https://muyteuk.com/p/' + product.id;
+
+        function handleShareCopy() {
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(shareUrl);
+            }
+          } catch (err) {}
+          setCopiedLink(true);
+          setTimeout(function () { setCopiedLink(false); }, 1500);
+        }
+
+        return e(
+          'section',
+          { 'aria-label': 'Product Detail', className: 'max-w-[1140px] mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg' },
+          // Breadcrumb & Back
+          e(
+            'div',
+            { className: 'flex flex-wrap items-center justify-between gap-2' },
+            e(
+              'nav',
+              { 'aria-label': 'Breadcrumb', className: 'flex flex-wrap items-center gap-1.5 font-body text-body-sm text-light-on-surface-variant' },
+              e(
+                'button',
+                { type: 'button', onClick: onClose, className: 'hover:text-light-primary hover:underline' },
+                'Home'
+              ),
+              e('span', { 'aria-hidden': 'true' }, '›'),
+              e(
+                'button',
+                {
+                  type: 'button',
+                  onClick: function () {
+                    if (cat) onSelectCategory(cat.id);
+                    onClose();
+                  },
+                  className: 'hover:text-light-primary hover:underline',
+                },
+                cat ? cat.name : 'Products'
+              ),
+              product.subCategory
+                ? e(
+                    React.Fragment,
+                    null,
+                    e('span', { 'aria-hidden': 'true' }, '›'),
+                    e('span', { className: 'text-light-on-surface' }, product.subCategory)
+                  )
+                : null
+            ),
+            e(
+              'button',
+              {
+                type: 'button',
+                onClick: onClose,
+                className: 'inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline',
+              },
+              e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, 'arrow_back'),
+              e('span', { 'data-design-text-token': 'label-sm' }, 'Back to Shop')
+            )
+          ),
+          // Main 2-column detail layout
+          e(
+            'div',
+            { className: 'grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start' },
+            // Left: Image Gallery + Thumbnails
+            e(
+              'div',
+              { className: 'lg:col-span-6 flex flex-col gap-gutter-md' },
+              e(
+                'div',
+                { className: 'relative w-full aspect-square rounded-xl overflow-hidden bg-light-surface-container-low border border-light-outline-variant/60' },
+                e('img', {
+                  src: thumbs[activeThumb],
+                  alt: product.title,
+                  className: isSold ? 'w-full h-full object-cover opacity-60' : 'w-full h-full object-cover',
+                }),
+                isSold
+                  ? e(
+                      'span',
+                      { className: 'absolute top-3 left-3 px-3 py-1 rounded-full bg-light-error text-light-on-error font-label text-label-sm' },
+                      'Sold'
+                    )
+                  : null
+              ),
+              e(
+                'div',
+                { className: 'grid grid-cols-4 gap-gutter-sm' },
+                thumbs.map(function (src, idx) {
+                  const isThumbActive = activeThumb === idx;
+                  return e(
+                    'button',
+                    {
+                      key: idx,
+                      type: 'button',
+                      onClick: function () { setActiveThumb(idx); },
+                      className: isThumbActive
+                        ? 'aspect-square rounded-lg overflow-hidden border-2 border-light-primary bg-light-surface-container-low'
+                        : 'aspect-square rounded-lg overflow-hidden border border-light-outline-variant/70 bg-light-surface-container-low opacity-75 hover:opacity-100',
+                    },
+                    e('img', { src: src, alt: product.title + ' view ' + (idx + 1), className: 'w-full h-full object-cover' })
+                  );
+                })
+              )
+            ),
+            // Right: Full Product Info Card
+            e(
+              'div',
+              { className: 'lg:col-span-6 rounded-xl border border-light-outline-variant bg-light-surface p-gutter-xl flex flex-col gap-gutter-lg' },
+              // Seller Profile Header
+              e(
+                'div',
+                { className: 'flex items-center justify-between gap-3 pb-3 border-b border-light-outline-variant/60' },
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () {
+                      if (onSelectSeller) onSelectSeller(product.seller || 'MuyTeuk Seller', product.sellerInitials || 'MT');
+                    },
+                    className: 'flex items-center gap-3 min-w-0 text-left hover:opacity-85 transition-opacity group',
+                  },
+                  e(
+                    'div',
+                    { className: 'w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-lg shrink-0' },
+                    product.sellerInitials || 'MT'
+                  ),
+                  e(
+                    'div',
+                    { className: 'flex flex-col min-w-0' },
+                    e('span', { className: 'font-title text-title-md text-light-on-surface group-hover:text-light-primary group-hover:underline truncate', 'data-design-text-token': 'title-md' }, product.seller || 'MuyTeuk Seller'),
+                    e('span', { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' }, 'Verified Seller · Phnom Penh')
+                  )
+                ),
+                e(
+                  'div',
+                  { className: 'flex items-center gap-2 shrink-0' },
+                  e(
+                    'span',
+                    { className: 'px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface tabular-nums', 'data-design-text-token': 'label-sm' },
+                    '4.9 ★'
+                  ),
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: function () { if (onToggleFollow) onToggleFollow(product.seller || 'MuyTeuk Seller'); },
+                      'aria-pressed': isFollowing ? 'true' : 'false',
+                      className: isFollowing
+                        ? 'inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-secondary-container border border-light-primary text-light-primary font-label text-label-sm transition-colors duration-state-change'
+                        : 'inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-sm transition-colors duration-state-change',
+                    },
+                    e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, isFollowing ? 'check' : 'person_add'),
+                    e('span', { 'data-design-text-token': 'label-sm' }, isFollowing ? 'Following' : 'Follow')
+                  )
+                )
+              ),
+              // Badges & Title & Price
+              e(
+                'div',
+                { className: 'flex flex-col gap-2' },
+                e(
+                  'div',
+                  { className: 'flex items-center gap-2' },
+                  e(
+                    'span',
+                    { className: 'px-2.5 py-1 rounded bg-light-on-surface text-light-surface font-label text-label-sm', 'data-design-text-token': 'label-sm' },
+                    'Buyer Protection'
+                  ),
+                  e(
+                    'span',
+                    {
+                      className: isSold
+                        ? 'px-2.5 py-1 rounded bg-light-error/10 text-light-error font-label text-label-sm'
+                        : 'px-2.5 py-1 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm',
+                      'data-design-text-token': 'label-sm',
+                    },
+                    isSold ? 'Sold' : isFree ? 'Free' : 'Available'
+                  )
+                ),
+                e('h1', { className: 'font-headline text-headline-lg text-light-on-surface text-balance', 'data-design-text-token': 'headline-lg' }, product.title),
+                e('p', { className: 'font-display text-display-lg-mobile text-light-primary tabular-nums', 'data-design-text-token': 'display-lg-mobile' }, isFree ? 'Free' : '$' + product.price.toFixed(2))
+              ),
+              // Details 2x2 Grid
+              e(
+                'div',
+                { className: 'flex flex-col gap-3 pt-3 border-t border-light-outline-variant/60' },
+                e('h2', { className: 'font-title text-title-md text-light-on-surface', 'data-design-text-token': 'title-md' }, 'Details'),
+                e(
+                  'div',
+                  { className: 'grid grid-cols-2 gap-4' },
+                  e(
+                    'div',
+                    { className: 'flex flex-col gap-0.5' },
+                    e('span', { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' }, 'Condition'),
+                    e('span', { className: 'font-body text-body-md text-light-on-surface', 'data-design-text-token': 'body-md' }, product.quality || 'New')
+                  ),
+                  e(
+                    'div',
+                    { className: 'flex flex-col gap-0.5' },
+                    e('span', { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' }, 'Category'),
+                    e('span', { className: 'font-body text-body-md text-light-on-surface', 'data-design-text-token': 'body-md' }, cat ? cat.name : 'General')
+                  ),
+                  e(
+                    'div',
+                    { className: 'flex flex-col gap-0.5' },
+                    e('span', { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' }, 'Rating'),
+                    e(StarRating, { rating: product.rating, reviews: product.reviews })
+                  ),
+                  e(
+                    'div',
+                    { className: 'flex flex-col gap-0.5' },
+                    e('span', { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' }, 'Listed by'),
+                    e(
+                      'div',
+                      { className: 'flex items-center gap-1.5' },
+                      e('span', { className: 'w-5 h-5 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-sm shrink-0' }, product.sellerInitials || 'MT'),
+                      e('span', { className: 'font-body text-body-md text-light-primary truncate', 'data-design-text-token': 'body-md' }, product.seller || 'MuyTeuk Seller')
+                    )
+                  )
+                )
+              ),
+              // Description
+              e(
+                'div',
+                { className: 'flex flex-col gap-2 pt-3 border-t border-light-outline-variant/60' },
+                e('h2', { className: 'font-title text-title-md text-light-on-surface', 'data-design-text-token': 'title-md' }, 'Description'),
+                e(
+                  'ul',
+                  { className: 'flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant' },
+                  e('li', null, '• Item: ' + product.title),
+                  e('li', null, '• Condition: ' + (product.quality || 'New') + ', inspected and ready for local pickup or delivery'),
+                  e('li', null, '• Location: Phnom Penh, Cambodia (same-day delivery available)'),
+                  expandedDesc
+                    ? e('li', null, '• Payment: Cash on delivery, ABA Pay, or Wing accepted via MuyTeuk Buyer Protection.')
+                    : null
+                ),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { setExpandedDesc(function (v) { return !v; }); },
+                    className: 'self-start font-label text-label-sm text-light-primary hover:underline mt-1',
+                  },
+                  expandedDesc ? 'Show less' : 'Read more'
+                )
+              ),
+              // Collections you may like
+              e(
+                'div',
+                { className: 'flex flex-col gap-2 pt-3 border-t border-light-outline-variant/60' },
+                e('span', { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' }, 'Collections you may like'),
+                e(
+                  'div',
+                  { className: 'flex flex-wrap gap-2' },
+                  [cat ? cat.name : 'Marketplace', product.subCategory || 'Featured', 'Phnom Penh Local', product.quality || 'New'].map(function (tag) {
+                    return e(
+                      'span',
+                      {
+                        key: tag,
+                        className: 'px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm',
+                        'data-design-text-token': 'label-sm',
+                      },
+                      tag
+                    );
+                  })
+                )
+              ),
+              // Bottom Action Bar: Like + Save + Share + Chat with Seller
+              e(
+                'div',
+                { className: 'flex flex-wrap items-center gap-2.5 pt-3 border-t border-light-outline-variant/60' },
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () {
+                      setLiked(function (v) { return !v; });
+                      setLikeCount(function (c) { return liked ? c - 1 : c + 1; });
+                    },
+                    'aria-label': 'Like product',
+                    className: 'inline-flex items-center gap-1.5 px-3 py-2.5 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm shrink-0',
+                  },
+                  e('span', {
+                    className: liked ? 'material-symbols-outlined text-[18px] text-light-error' : 'material-symbols-outlined text-[18px]',
+                    style: liked ? { fontVariationSettings: "'FILL' 1" } : undefined,
+                  }, 'favorite'),
+                  e('span', { className: 'tabular-nums' }, String(likeCount))
+                ),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { if (onToggleSave) onToggleSave(product); },
+                    'aria-pressed': saved ? 'true' : 'false',
+                    'aria-label': saved ? 'Saved product' : 'Save product',
+                    className: saved
+                      ? 'inline-flex items-center gap-1.5 px-3 py-2.5 rounded border border-light-primary bg-light-secondary-container text-light-primary font-label text-label-sm shrink-0 transition-colors duration-state-change'
+                      : 'inline-flex items-center gap-1.5 px-3 py-2.5 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm shrink-0 transition-colors duration-state-change',
+                  },
+                  e('span', {
+                    className: 'material-symbols-outlined text-[18px]',
+                    style: saved ? { fontVariationSettings: "'FILL' 1" } : undefined,
+                    'aria-hidden': 'true',
+                  }, saved ? 'bookmark' : 'bookmark_border'),
+                  e('span', { 'data-design-text-token': 'label-sm' }, saved ? 'Saved' : 'Save')
+                ),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: handleShareCopy,
+                    'aria-label': 'Share product',
+                    className: 'inline-flex items-center gap-1.5 px-3 py-2.5 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm shrink-0 transition-colors duration-state-change',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'share'),
+                  e('span', { 'data-design-text-token': 'label-sm' }, copiedLink ? 'Shared!' : 'Share')
+                ),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { onChatSeller(product); },
+                    'aria-label': 'Chat with seller',
+                    className: 'flex-1 min-w-[140px] py-2.5 px-4 rounded bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-2 transition-colors duration-state-change',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'chat_bubble'),
+                  e('span', { 'data-design-text-token': 'label-lg' }, 'Chat')
+                )
+              )
+            )
+          )
+        );
+      }
+
+      function PostListingView({ onPublish, onCancel }) {
+        const [title, setTitle] = useState('');
+        const [price, setPrice] = useState('');
+        const [category, setCategory] = useState('electronics');
+        const activeCat = CATEGORIES.find(function (c) { return c.id === category; }) || CATEGORIES[1];
+        const [subCategory, setSubCategory] = useState(activeCat.subCategories[0] || '');
+
+        function handleCategoryChange(newCatId) {
+          setCategory(newCatId);
+          const found = CATEGORIES.find(function (c) { return c.id === newCatId; });
+          setSubCategory(found && found.subCategories.length ? found.subCategories[0] : '');
+        }
+
+        function handleSubmit(ev) {
+          ev.preventDefault();
+          if (!title.trim() || price === '') return;
+          const numPrice = Math.max(0, Number(price) || 0);
+          onPublish({
+            id: 'listing-' + Date.now(),
+            title: title.trim(),
+            price: numPrice,
+            quality: 'New',
+            seller: 'Sokha Meas',
+            sellerInitials: 'SM',
+            postedAt: 'Just now',
+            status: numPrice === 0 ? 'free' : 'available',
+            category: category,
+            subCategory: subCategory,
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrBVYrYIJtdSL5j0TdD8L1riw-0WbtgHNq6c7RQFIMlf0D4LCpUY0PS8_RoRf-stqTY-57ZXQ8YbOxVN1RAGxiwDo-1qhecs2ia-doql5JT6zbANQ_o6OCRDGib4RhEhQm7CS91KQekAHMAWcHbYYykrg6q752vnOyuJEjI-BiqfmU6QSaoPAbwDhh4EsyEXt3Tsy5G7F05v-c_ZwJ4EWDOFp3fImo6TD2Esnp1KLfcMXumCzs7Z',
+            rating: 5.0,
+            reviews: 1,
+          });
+        }
+
+        return e(
+          'section',
+          { className: 'max-w-[1140px] mx-auto px-gutter-lg py-section' },
+          e(
+            'div',
+            { className: 'max-w-xl mx-auto bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg' },
+            e(
+              'div',
+              { className: 'flex items-center justify-between border-b border-light-outline-variant pb-3' },
+              e('h1', { className: 'font-headline text-headline-lg text-light-on-surface', 'data-design-text-token': 'headline-lg' }, 'Post a Product'),
+              e(
+                'button',
+                { type: 'button', onClick: onCancel, className: 'font-label text-label-sm text-light-on-surface-variant hover:text-light-primary' },
+                'Back to Shop'
+              )
+            ),
+            e(
+              'form',
+              { onSubmit: handleSubmit, className: 'flex flex-col gap-gutter-md' },
+              e(
+                'div',
+                { className: 'flex flex-col gap-1' },
+                e('label', { htmlFor: 'post-title', className: 'font-label text-label-lg text-light-on-surface' }, 'Product Title'),
+                e('input', {
+                  id: 'post-title',
+                  type: 'text',
+                  required: true,
+                  placeholder: 'e.g. Wireless Bluetooth Headphones',
+                  value: title,
+                  onChange: function (ev) { setTitle(ev.target.value); },
+                  className: 'rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface',
+                })
+              ),
+              e(
+                'div',
+                { className: 'grid grid-cols-1 sm:grid-cols-2 gap-gutter-md' },
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-1' },
+                  e('label', { htmlFor: 'post-price', className: 'font-label text-label-lg text-light-on-surface' }, 'Price (USD)'),
+                  e('input', {
+                    id: 'post-price',
+                    type: 'number',
+                    step: '0.01',
+                    min: '0.50',
+                    required: true,
+                    placeholder: '25.00',
+                    value: price,
+                    onChange: function (ev) { setPrice(ev.target.value); },
+                    className: 'rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface tabular-nums',
+                  })
+                ),
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-1' },
+                  e('label', { htmlFor: 'post-category', className: 'font-label text-label-lg text-light-on-surface' }, 'Category'),
+                  e(
+                    'select',
+                    {
+                      id: 'post-category',
+                      value: category,
+                      onChange: function (ev) { handleCategoryChange(ev.target.value); },
+                      className: 'rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface',
+                    },
+                    CATEGORIES.filter(function (c) { return c.id !== 'all'; }).map(function (c) {
+                      return e('option', { key: c.id, value: c.id }, c.name);
+                    })
+                  )
+                )
+              ),
+              activeCat.subCategories.length > 0
+                ? e(
+                    'div',
+                    { className: 'flex flex-col gap-1' },
+                    e('label', { htmlFor: 'post-sub', className: 'font-label text-label-lg text-light-on-surface' }, 'Sub-category'),
+                    e(
+                      'select',
+                      {
+                        id: 'post-sub',
+                        value: subCategory,
+                        onChange: function (ev) { setSubCategory(ev.target.value); },
+                        className: 'rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface',
+                      },
+                      activeCat.subCategories.map(function (sub) {
+                        return e('option', { key: sub, value: sub }, sub);
+                      })
+                    )
+                  )
+                : null,
+              e(
+                'button',
+                {
+                  type: 'submit',
+                  className: 'mt-2 w-full py-2.5 px-4 rounded bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-lg transition-colors duration-state-change',
+                },
+                e('span', { 'data-design-text-token': 'label-lg' }, 'Publish Listing')
+              )
+            )
+          )
+        );
+      }
+
+      function getSellerInitials(name) {
+        if (!name) return 'MT';
+        const parts = String(name).trim().split(/\s+/);
+        if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+        return parts[0].slice(0, 2).toUpperCase();
+      }
+
+      function ChatView({ threads, activeThreadId, onSelectThread, onSendMessage, onSelectSeller, onSelectProduct, onBackHome }) {
+        const [draft, setDraft] = useState('');
+        const [showStickers, setShowStickers] = useState(false);
+        const fileInputRef = React.useRef(null);
+        const activeThread = threads.find(function (t) { return t.id === activeThreadId; }) || threads[0];
+        const activeInitials = getSellerInitials(activeThread.seller);
+        const activeOnline = isAccountOnline(activeThread.seller);
+        const STICKERS = ['👍', '🙏', '❤️', '🔥', '🎉', '🤝', '📦', '✨'];
+
+        function handleSend(ev) {
+          ev.preventDefault();
+          if (!draft.trim()) return;
+          onSendMessage(activeThread.id, draft.trim());
+          setDraft('');
+        }
+
+        function handleSendSticker(sticker) {
+          onSendMessage(activeThread.id, { type: 'sticker', text: sticker });
+          setShowStickers(false);
+        }
+
+        function handleImageUpload(ev) {
+          const file = ev.target.files && ev.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = function () {
+            onSendMessage(activeThread.id, {
+              type: 'image',
+              imageUrl: reader.result,
+              text: 'Photo: ' + file.name,
+            });
+          };
+          reader.readAsDataURL(file);
+          ev.target.value = '';
+        }
+
+        function handleSendMapLink() {
+          onSendMessage(activeThread.id, {
+            type: 'map',
+            locationName: 'Phnom Penh · Central Pickup Point',
+            mapUrl: 'https://maps.google.com/?q=11.5564,104.9282',
+            text: 'Shared pickup location',
+          });
+        }
+
+        return e(
+          'section',
+          { className: 'max-w-[1140px] mx-auto px-gutter-lg py-section' },
+          e(
+            'div',
+            { className: 'bg-light-surface border border-light-outline-variant rounded-md overflow-hidden grid grid-cols-1 md:grid-cols-3 min-h-[460px]' },
+            // Thread list
+            e(
+              'aside',
+              { className: 'border-b md:border-b-0 md:border-r border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-2' },
+              e(
+                'div',
+                { className: 'flex items-center justify-between pb-2 border-b border-light-outline-variant' },
+                e('h2', { className: 'font-headline text-headline-md text-light-on-surface' }, 'Messages'),
+                e('button', { type: 'button', onClick: onBackHome, className: 'font-label text-label-sm text-light-primary hover:underline' }, 'Shop')
+              ),
+              threads.map(function (t) {
+                const selected = t.id === activeThread.id;
+                const tInitials = getSellerInitials(t.seller);
+                const tOnline = isAccountOnline(t.seller);
+                return e(
+                  'button',
+                  {
+                    key: t.id,
+                    type: 'button',
+                    onClick: function () { onSelectThread(t.id); },
+                    className: selected
+                      ? 'text-left p-2.5 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center gap-3'
+                      : 'text-left p-2.5 rounded hover:bg-light-surface-container text-light-on-surface flex items-center gap-3',
+                  },
+                  e(
+                    'div',
+                    { className: 'relative w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md shrink-0' },
+                    tInitials,
+                    e('span', {
+                      className: tOnline
+                        ? 'absolute bottom-0 right-0 w-3 h-3 rounded-full border-2 border-light-surface bg-sky-blue'
+                        : 'absolute bottom-0 right-0 w-3 h-3 rounded-full border-2 border-light-surface bg-light-outline',
+                    })
+                  ),
+                  e(
+                    'div',
+                    { className: 'flex flex-col min-w-0 gap-0.5' },
+                    e('span', { className: 'font-title text-title-md truncate' }, t.seller),
+                    e('span', { className: 'font-body text-body-sm opacity-80 truncate' }, t.messages[t.messages.length - 1].text)
+                  )
+                );
+              })
+            ),
+            // Active conversation
+            e(
+              'div',
+              { className: 'md:col-span-2 flex flex-col justify-between p-gutter-lg' },
+              e(
+                'div',
+                { className: 'flex flex-col gap-3' },
+                e(
+                  'div',
+                  { className: 'flex items-center justify-between gap-3 pb-3 border-b border-light-outline-variant' },
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: function () { if (onSelectSeller) onSelectSeller(activeThread.seller, activeInitials); },
+                      className: 'flex items-center gap-3 min-w-0 text-left hover:opacity-85 transition-opacity group',
+                    },
+                    e(
+                      'div',
+                      { className: 'relative w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md shrink-0' },
+                      activeInitials,
+                      e('span', {
+                        className: activeOnline
+                          ? 'absolute bottom-0 right-0 w-3 h-3 rounded-full border-2 border-light-surface bg-sky-blue'
+                          : 'absolute bottom-0 right-0 w-3 h-3 rounded-full border-2 border-light-surface bg-light-outline',
+                      })
+                    ),
+                    e(
+                      'div',
+                      { className: 'flex flex-col min-w-0' },
+                      e('h3', { className: 'font-title text-title-md text-light-on-surface group-hover:text-light-primary group-hover:underline truncate' }, activeThread.seller),
+                      e('span', { className: 'font-body text-body-sm text-light-on-surface-variant' }, activeOnline ? 'Online now' : 'Offline · Active 2h ago')
+                    )
+                  ),
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: function () { if (onSelectSeller) onSelectSeller(activeThread.seller, activeInitials); },
+                      className: 'px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container font-label text-label-sm text-light-on-surface shrink-0 transition-colors',
+                    },
+                    'View Profile'
+                  )
+                ),
+                e(
+                  'div',
+                  { className: 'flex flex-col gap-2.5 py-2' },
+                  activeThread.messages.map(function (msg, idx) {
+                    const isMe = msg.from === 'me';
+                    if (msg.type === 'sticker') {
+                      return e(
+                        'div',
+                        { key: idx, className: isMe ? 'flex justify-end' : 'flex justify-start' },
+                        e('span', { className: 'text-display-lg leading-none select-none', 'aria-label': 'Sticker ' + msg.text }, msg.text)
+                      );
+                    }
+                    if (msg.type === 'image') {
+                      return e(
+                        'div',
+                        { key: idx, className: isMe ? 'flex justify-end' : 'flex justify-start' },
+                        e(
+                          'div',
+                          { className: 'max-w-xs rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface p-1.5 flex flex-col gap-1' },
+                          e('img', { src: msg.imageUrl, alt: msg.text || 'Uploaded chat image', className: 'w-48 h-36 object-cover rounded' }),
+                          e('span', { className: 'font-body text-body-sm text-light-on-surface-variant px-1 truncate' }, msg.text)
+                        )
+                      );
+                    }
+                    if (msg.type === 'map') {
+                      return e(
+                        'div',
+                        { key: idx, className: isMe ? 'flex justify-end' : 'flex justify-start' },
+                        e(
+                          'a',
+                          {
+                            href: msg.mapUrl || 'https://maps.google.com/?q=11.5564,104.9282',
+                            target: '_blank',
+                            rel: 'noopener noreferrer',
+                            className: isMe
+                              ? 'max-w-xs rounded-lg border border-light-primary bg-light-secondary-container text-light-on-secondary-container p-3 flex items-center gap-2.5 hover:opacity-90 transition-opacity'
+                              : 'max-w-xs rounded-lg border border-light-outline-variant bg-light-surface-container text-light-on-surface p-3 flex items-center gap-2.5 hover:opacity-90 transition-opacity',
+                          },
+                          e('span', { className: 'material-symbols-outlined text-[22px] text-light-primary shrink-0', 'aria-hidden': 'true' }, 'location_on'),
+                          e(
+                            'div',
+                            { className: 'flex flex-col min-w-0' },
+                            e('span', { className: 'font-label text-label-md truncate' }, msg.locationName || 'Pickup Location'),
+                            e('span', { className: 'font-body text-body-sm text-light-primary underline' }, 'Open in Google Maps')
+                          )
+                        )
+                      );
+                    }
+                    if (msg.product) {
+                      const linkedProd = msg.product;
+                      const isFreeLinked = linkedProd.status === 'free' || linkedProd.price === 0;
+                      return e(
+                        'div',
+                        { key: idx, className: isMe ? 'flex justify-end' : 'flex justify-start' },
+                        e(
+                          'button',
+                          {
+                            type: 'button',
+                            onClick: function () { if (onSelectProduct) onSelectProduct(linkedProd); },
+                            className: isMe
+                              ? 'max-w-sm text-left rounded-lg overflow-hidden border border-light-primary bg-light-primary text-light-on-primary hover:opacity-95 transition-opacity flex flex-col'
+                              : 'max-w-sm text-left rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container text-light-on-surface hover:opacity-95 transition-opacity flex flex-col',
+                          },
+                          e(
+                            'div',
+                            { className: 'flex items-center gap-2.5 p-2 bg-light-surface text-light-on-surface border-b border-light-outline-variant/60' },
+                            e('img', { src: linkedProd.image, alt: linkedProd.title, className: 'w-12 h-12 rounded object-cover shrink-0 bg-light-surface-container-low' }),
+                            e(
+                              'div',
+                              { className: 'flex flex-col min-w-0 flex-1' },
+                              e('span', { className: 'font-title text-title-sm text-light-on-surface line-clamp-1' }, linkedProd.title),
+                              e('span', { className: 'font-label text-label-sm text-light-primary tabular-nums' }, isFreeLinked ? 'Free' : '$' + Number(linkedProd.price || 0).toFixed(2))
+                            ),
+                            e('span', { className: 'material-symbols-outlined text-[18px] text-light-primary shrink-0', 'aria-hidden': 'true' }, 'chevron_right')
+                          ),
+                          e('span', { className: 'px-3.5 py-2 font-body text-body-md underline decoration-light-on-primary/40' }, msg.text)
+                        )
+                      );
+                    }
+                    return e(
+                      'div',
+                      { key: idx, className: isMe ? 'flex justify-end' : 'flex justify-start' },
+                      e(
+                        'div',
+                        {
+                          className: isMe
+                            ? 'max-w-sm px-3.5 py-2 rounded-md bg-light-primary text-light-on-primary font-body text-body-md'
+                            : 'max-w-sm px-3.5 py-2 rounded-md bg-light-surface-container text-light-on-surface font-body text-body-md',
+                        },
+                        msg.text
+                      )
+                    );
+                  })
+                )
+              ),
+              e(
+                'div',
+                { className: 'flex flex-col gap-2 pt-3 border-t border-light-outline-variant' },
+                showStickers
+                  ? e(
+                      'div',
+                      { className: 'flex flex-wrap items-center gap-2 p-2 rounded-lg bg-light-surface-container-low border border-light-outline-variant' },
+                      STICKERS.map(function (st) {
+                        return e(
+                          'button',
+                          {
+                            key: st,
+                            type: 'button',
+                            onClick: function () { handleSendSticker(st); },
+                            className: 'w-9 h-9 rounded hover:bg-light-surface-container flex items-center justify-center text-headline-md transition-colors',
+                            'aria-label': 'Send sticker ' + st,
+                          },
+                          st
+                        );
+                      })
+                    )
+                  : null,
+                e(
+                  'form',
+                  { onSubmit: handleSend, className: 'flex items-center gap-2' },
+                  e('input', {
+                    ref: fileInputRef,
+                    type: 'file',
+                    accept: 'image/*',
+                    onChange: handleImageUpload,
+                    className: 'hidden',
+                  }),
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: function () { setShowStickers(function (prev) { return !prev; }); },
+                      'aria-label': 'Send sticker',
+                      title: 'Stickers',
+                      className: showStickers
+                        ? 'w-9 h-9 rounded-full bg-light-secondary-container text-light-primary flex items-center justify-center shrink-0 transition-colors'
+                        : 'w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0 transition-colors',
+                    },
+                    e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'sentiment_satisfied')
+                  ),
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: function () { if (fileInputRef.current) fileInputRef.current.click(); },
+                      'aria-label': 'Upload image',
+                      title: 'Upload Image',
+                      className: 'w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0 transition-colors',
+                    },
+                    e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'image')
+                  ),
+                  e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: handleSendMapLink,
+                      'aria-label': 'Share map location',
+                      title: 'Share Map Link',
+                      className: 'w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0 transition-colors',
+                    },
+                    e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'location_on')
+                  ),
+                  e('input', {
+                    type: 'text',
+                    value: draft,
+                    onChange: function (ev) { setDraft(ev.target.value); },
+                    placeholder: 'Write a message to ' + activeThread.seller + '...',
+                    className: 'flex-1 min-w-0 rounded border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface',
+                  }),
+                  e(
+                    'button',
+                    { type: 'submit', className: 'px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg shrink-0' },
+                    'Send'
+                  )
+                )
+              )
+            )
+          )
+        );
+      }
+
+      function OrdersView({ orders, onBackHome }) {
+        return e(
+          'section',
+          { className: 'max-w-[1140px] mx-auto px-gutter-lg py-section' },
+          e(
+            'div',
+            { className: 'flex items-center justify-between mb-gutter-lg' },
+            e('h1', { className: 'font-headline text-headline-lg text-light-on-surface', 'data-design-text-token': 'headline-lg' }, 'Your Orders'),
+            e(
+              'button',
+              { type: 'button', onClick: onBackHome, className: 'px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg' },
+              'Continue Shopping'
+            )
+          ),
+          e(
+            'div',
+            { className: 'flex flex-col gap-gutter-md' },
+            orders.map(function (order) {
+              return e(
+                'article',
+                { key: order.id, className: 'bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-3' },
+                e(
+                  'div',
+                  { className: 'flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-light-outline-variant/60' },
+                  e(
+                    'div',
+                    { className: 'flex items-center gap-4' },
+                    e('span', { className: 'font-mono text-mono-sm text-light-on-surface-variant tabular-nums' }, 'Order #' + order.id),
+                    e('span', { className: 'font-body text-body-sm text-light-on-surface-variant' }, order.date)
+                  ),
+                  e(
+                    'div',
+                    { className: 'flex items-center gap-3' },
+                    e('span', { className: 'px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm' }, order.status),
+                    e('span', { className: 'font-title text-title-md text-light-on-surface tabular-nums' }, '$' + order.total.toFixed(2))
+                  )
+                ),
+                e(
+                  'ul',
+                  { className: 'flex flex-col gap-1.5' },
+                  order.items.map(function (item, i) {
+                    return e(
+                      'li',
+                      { key: i, className: 'font-body text-body-md text-light-on-surface flex justify-between' },
+                      e('span', null, item.qty + ' × ' + item.title),
+                      e('span', { className: 'tabular-nums text-light-on-surface-variant' }, '$' + (item.price * item.qty).toFixed(2))
+                    );
+                  })
+                )
+              );
+            })
+          )
+        );
+      }
+
+      function isAccountOnline(name) {
+        return name !== 'Bopha Kitchen' && name !== 'Khmer Sports Hub' && name !== 'Mekong Moto';
+      }
+
+      function ProfileView({
+        profileUser,
+        isOwnProfile,
+        accountProducts,
+        orderCount,
+        isFollowing,
+        onToggleFollow,
+        onChatSeller,
+        onSelectProduct,
+        onOpenOrders,
+        onOpenPost,
+        onBackHome,
+      }) {
+        const [postFilter, setPostFilter] = useState('all');
+        const [viewMode, setViewMode] = useState('grid');
+        const [ownOnline, setOwnOnline] = useState(true);
+
+        const displayUser = profileUser || { name: 'Sokha Meas', initials: 'SM' };
+        const isOnline = isOwnProfile ? ownOnline : isAccountOnline(displayUser.name);
+        const listings = accountProducts || [];
+        const followerCount = 128 + (isFollowing ? 1 : 0);
+        const totalLikes = listings.reduce(function (sum, item) { return sum + (item.reviews || 0); }, 0);
+
+        const availableListings = listings.filter(function (item) { return item.status !== 'sold'; });
+        const soldListings = listings.filter(function (item) { return item.status === 'sold'; });
+        const visibleListings = postFilter === 'available'
+          ? availableListings
+          : postFilter === 'sold'
+            ? soldListings
+            : listings;
+
+        return e(
+          'section',
+          { className: 'max-w-[1140px] mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg' },
+          // Top Profile Header Card
+          e(
+            'div',
+            { className: 'max-w-4xl w-full mx-auto bg-light-surface border border-light-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-md' },
+            // Cover Banner with bottom-right stats overlay
+            e(
+              'div',
+              { className: 'relative w-full h-40 sm:h-48 rounded-lg overflow-hidden bg-light-surface-container' },
+              e('img', {
+                src: 'https://lh3.googleusercontent.com/aida/ALJJyrAaz7qsISMs69dUnaXgpo1hZ6ibjrWAu-9LVTMXuXasd-7KieoHQm_wKk5Lwr2-ByiHSXQKsTwK1xX6Twf1smTow8xSc7MRnH9dRixqQPesOwWKs4vfNjAdBRp0Z33E_L9kGpiyMo--362TU1cwZj2P17nnNZW3B3F1ePnMucISuEFLV1fu4JOEarzMixY1KYUhjlrMo4l3WcGMGwL5J1bZyuhzO2XwDwrSw57IeH4_MggQBJnvGo_jHsU',
+                alt: displayUser.name + ' cover',
+                className: 'w-full h-full object-cover',
+              }),
+              e('div', { className: 'absolute inset-0 bg-light-on-surface/25' }),
+              e(
+                'button',
+                {
+                  type: 'button',
+                  onClick: onBackHome,
+                  className: 'absolute top-3 left-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface/90 text-light-on-surface hover:bg-light-surface font-label text-label-sm transition-colors',
+                },
+                e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, 'arrow_back'),
+                e('span', null, 'Back to Shop')
+              ),
+              e(
+                'div',
+                { className: 'absolute bottom-3 right-3 rounded-lg bg-light-on-surface/65 text-light-surface px-4 py-2 flex items-center gap-4' },
+                e(
+                  'div',
+                  { className: 'flex flex-col' },
+                  e('span', { className: 'font-title text-title-sm tabular-nums' }, String(isOwnProfile ? orderCount : followerCount)),
+                  e('span', { className: 'font-body text-body-sm opacity-85' }, isOwnProfile ? 'orders' : 'followers')
+                ),
+                e(
+                  'div',
+                  { className: 'flex flex-col' },
+                  e('span', { className: 'font-title text-title-sm tabular-nums' }, String(listings.length)),
+                  e('span', { className: 'font-body text-body-sm opacity-85' }, 'posts')
+                ),
+                e(
+                  'div',
+                  { className: 'flex flex-col' },
+                  e('span', { className: 'font-title text-title-sm tabular-nums' }, String(totalLikes || 49)),
+                  e('span', { className: 'font-body text-body-sm opacity-85' }, 'likes')
+                )
+              )
+            ),
+            // Centered overlapping avatar + left/right action pills
+            e(
+              'div',
+              { className: 'relative flex flex-col items-center pb-2' },
+              e(
+                'div',
+                { className: 'relative -mt-14 w-24 h-24 rounded-full border-4 border-light-surface bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-headline-lg z-10' },
+                displayUser.initials || 'MT',
+                e('span', {
+                  title: isOnline ? 'Online' : 'Offline',
+                  'aria-label': isOnline ? 'Account is online' : 'Account is offline',
+                  className: isOnline
+                    ? 'absolute bottom-0.5 right-0.5 w-5 h-5 rounded-full border-2 border-light-surface bg-sky-blue'
+                    : 'absolute bottom-0.5 right-0.5 w-5 h-5 rounded-full border-2 border-light-surface bg-light-outline',
+                })
+              ),
+              e(
+                'div',
+                { className: 'w-full flex flex-wrap items-center justify-between gap-3 mt-3 sm:-mt-8 px-1' },
+                isOwnProfile
+                  ? e(
+                      'div',
+                      { className: 'flex items-center gap-2' },
+                      e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: onOpenPost,
+                          className: 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-md transition-colors',
+                        },
+                        e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, 'add_circle'),
+                        e('span', null, 'Post Product')
+                      ),
+                      e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: onOpenOrders,
+                          className: 'w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container flex items-center justify-center text-light-on-surface',
+                          'aria-label': 'View Orders',
+                          title: 'View Orders',
+                        },
+                        e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'receipt_long')
+                      )
+                    )
+                  : e(
+                      'div',
+                      { className: 'flex items-center gap-2' },
+                      e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: function () { if (onToggleFollow) onToggleFollow(displayUser.name); },
+                          'aria-pressed': isFollowing ? 'true' : 'false',
+                          className: isFollowing
+                            ? 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-light-primary bg-light-secondary-container text-light-primary font-label text-label-md transition-colors'
+                            : 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-on-surface font-label text-label-md transition-colors',
+                        },
+                        e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, isFollowing ? 'check' : 'person_add'),
+                        e('span', null, isFollowing ? 'Following' : 'Follow')
+                      ),
+                      e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: function () {
+                            if (onChatSeller) {
+                              onChatSeller({
+                                title: listings[0] ? listings[0].title : displayUser.name + ' Store',
+                                seller: displayUser.name,
+                              });
+                            }
+                          },
+                          'aria-label': 'Chat with ' + displayUser.name,
+                          className: 'w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container flex items-center justify-center text-light-on-surface',
+                        },
+                        e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'mail')
+                      )
+                    ),
+                e(
+                  'div',
+                  { className: 'flex items-center gap-2' },
+                  e(
+                    'span',
+                    { className: 'px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface tabular-nums' },
+                    '4.9 ★'
+                  ),
+                  e(
+                    'span',
+                    { className: 'px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant' },
+                    'Phnom Penh'
+                  )
+                )
+              ),
+              e(
+                'div',
+                { className: 'text-center mt-4 flex flex-col items-center gap-1.5' },
+                e('h1', { className: 'font-headline text-headline-md text-light-on-surface', 'data-design-text-token': 'headline-md' }, displayUser.name),
+                e(
+                  'div',
+                  { className: 'flex flex-wrap items-center justify-center gap-2' },
+                  e(
+                    'p',
+                    { className: 'font-body text-body-sm text-light-on-surface-variant', 'data-design-text-token': 'body-sm' },
+                    isOwnProfile ? 'Phnom Penh, Cambodia · Member since 2026' : 'Verified Seller · Phnom Penh, Cambodia'
+                  ),
+                  isOwnProfile
+                    ? e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: function () { setOwnOnline(function (prev) { return !prev; }); },
+                          title: 'Click to toggle your online status',
+                          className: isOnline
+                            ? 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm transition-colors'
+                            : 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm transition-colors',
+                        },
+                        e('span', { className: isOnline ? 'w-2 h-2 rounded-full bg-sky-blue' : 'w-2 h-2 rounded-full bg-light-outline' }),
+                        e('span', null, isOnline ? 'Online' : 'Offline')
+                      )
+                    : e(
+                        'span',
+                        {
+                          className: isOnline
+                            ? 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm'
+                            : 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm',
+                        },
+                        e('span', { className: isOnline ? 'w-2 h-2 rounded-full bg-sky-blue' : 'w-2 h-2 rounded-full bg-light-outline' }),
+                        e('span', null, isOnline ? 'Online' : 'Offline · 2h ago')
+                      )
+                )
+              )
+            )
+          ),
+          // Bottom Posts / Listings Card
+          e(
+            'div',
+            { className: 'max-w-4xl w-full mx-auto bg-light-surface border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-lg' },
+            // Filter Pills + Grid/List Toggle
+            e(
+              'div',
+              { className: 'flex flex-wrap items-center justify-between gap-3' },
+              e(
+                'div',
+                { className: 'flex flex-wrap items-center gap-2' },
+                [
+                  { id: 'all', label: 'Posts', count: listings.length },
+                  { id: 'available', label: 'Available', count: availableListings.length },
+                  { id: 'sold', label: 'Sold', count: soldListings.length },
+                ].map(function (tab) {
+                  const active = postFilter === tab.id;
+                  return e(
+                    'button',
+                    {
+                      key: tab.id,
+                      type: 'button',
+                      onClick: function () { setPostFilter(tab.id); },
+                      className: active
+                        ? 'inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-on-surface text-light-surface font-label text-label-md transition-colors'
+                        : 'inline-flex items-center gap-2 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface hover:bg-light-surface-container text-light-on-surface font-label text-label-md transition-colors',
+                    },
+                    e('span', null, tab.label),
+                    e(
+                      'span',
+                      {
+                        className: active
+                          ? 'px-1.5 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums'
+                          : 'px-1.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm tabular-nums',
+                      },
+                      String(tab.count)
+                    )
+                  );
+                })
+              ),
+              e(
+                'div',
+                { className: 'inline-flex items-center rounded-full border border-light-outline-variant p-0.5 bg-light-surface-container-low' },
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { setViewMode('grid'); },
+                    'aria-label': 'Grid view',
+                    className: viewMode === 'grid'
+                      ? 'w-8 h-8 rounded-full bg-light-on-surface text-light-surface flex items-center justify-center'
+                      : 'w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-center',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'grid_view')
+                ),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: function () { setViewMode('list'); },
+                    'aria-label': 'List view',
+                    className: viewMode === 'list'
+                      ? 'w-8 h-8 rounded-full bg-light-on-surface text-light-surface flex items-center justify-center'
+                      : 'w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-center',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[18px]', 'aria-hidden': 'true' }, 'view_list')
+                )
+              )
+            ),
+            // Posts Grid / List
+            visibleListings.length === 0
+              ? e(
+                  'div',
+                  { className: 'p-gutter-xl rounded-xl bg-light-surface-container-low border border-light-outline-variant text-center flex flex-col items-center gap-2' },
+                  e('p', { className: 'font-body text-body-md text-light-on-surface-variant' }, isOwnProfile ? 'No posts in this view yet.' : 'No posts in this category.'),
+                  isOwnProfile
+                    ? e('button', { type: 'button', onClick: onOpenPost, className: 'font-label text-label-md text-light-primary hover:underline' }, 'Post your first item')
+                    : null
+                )
+              : e(
+                  'div',
+                  { className: viewMode === 'grid' ? 'grid grid-cols-1 sm:grid-cols-2 gap-gutter-md' : 'flex flex-col gap-gutter-md' },
+                  visibleListings.map(function (item) {
+                    const isFreeItem = item.status === 'free' || item.price === 0;
+                    const isSoldItem = item.status === 'sold';
+                    return e(
+                      'button',
+                      {
+                        key: item.id,
+                        type: 'button',
+                        onClick: function () { if (onSelectProduct) onSelectProduct(item); },
+                        className: viewMode === 'grid'
+                          ? 'text-left rounded-xl border border-light-outline-variant bg-light-surface hover:border-light-primary/60 p-3 flex flex-col gap-3 transition-colors duration-state-change'
+                          : 'text-left rounded-xl border border-light-outline-variant bg-light-surface hover:border-light-primary/60 p-3 flex flex-col sm:flex-row gap-4 items-start sm:items-center transition-colors duration-state-change',
+                      },
+                      e(
+                        'div',
+                        { className: viewMode === 'grid' ? 'w-full h-44 rounded-lg overflow-hidden bg-light-surface-container-low' : 'w-full sm:w-44 h-32 rounded-lg overflow-hidden bg-light-surface-container-low shrink-0' },
+                        e('img', {
+                          src: item.image,
+                          alt: item.title,
+                          className: isSoldItem ? 'w-full h-full object-cover opacity-60' : 'w-full h-full object-cover',
+                        })
+                      ),
+                      e(
+                        'div',
+                        { className: 'flex-1 min-w-0 flex flex-col gap-2 w-full' },
+                        e(
+                          'div',
+                          { className: 'flex items-start justify-between gap-2' },
+                          e('h3', { className: 'font-title text-title-md text-light-on-surface line-clamp-1', 'data-design-text-token': 'title-md' }, item.title),
+                          e(
+                            'span',
+                            {
+                              className: isSoldItem
+                                ? 'px-2.5 py-0.5 rounded-full bg-light-error/10 text-light-error font-label text-label-sm shrink-0'
+                                : isFreeItem
+                                  ? 'px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0'
+                                  : 'px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0',
+                            },
+                            isSoldItem ? 'Sold' : isFreeItem ? 'Free' : 'Available'
+                          )
+                        ),
+                        e(
+                          'p',
+                          { className: 'font-body text-body-sm text-light-on-surface-variant line-clamp-2', 'data-design-text-token': 'body-sm' },
+                          'Condition: ' + (item.quality || 'New') + ' · Ready for pickup or delivery in Phnom Penh.'
+                        ),
+                        e(
+                          'div',
+                          { className: 'flex flex-wrap items-center gap-2 pt-1' },
+                          e(
+                            'span',
+                            { className: 'inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface font-label text-label-sm text-light-primary tabular-nums' },
+                            isFreeItem ? 'Free' : '$' + item.price.toFixed(2)
+                          ),
+                          e(
+                            'span',
+                            { className: 'inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface font-label text-label-sm text-light-on-surface-variant tabular-nums' },
+                            e('span', { className: 'material-symbols-outlined text-[14px]', 'aria-hidden': 'true' }, 'favorite_border'),
+                            e('span', null, String(item.reviews || 12) + ' likes')
+                          ),
+                          e(
+                            'span',
+                            { className: 'inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface font-label text-label-sm text-light-on-surface-variant tabular-nums' },
+                            e('span', { className: 'material-symbols-outlined text-[14px]', 'aria-hidden': 'true' }, 'public'),
+                            e('span', null, item.postedAt || '1h')
+                          )
+                        )
+                      )
+                    );
+                  })
+                )
+          )
+        );
+      }
+
+      function SavedDrawer({ isOpen, onClose, savedItems, onRemoveSaved, onClearSaved, onSelectProduct }) {
+        if (!isOpen) return null;
+
+        return e(
+          'div',
+          { className: 'fixed inset-0 z-50 flex justify-end bg-light-on-surface/40' },
+          e(
+            'aside',
+            { className: 'w-full max-w-md bg-light-surface h-full flex flex-col justify-between p-gutter-lg border-l border-light-outline-variant' },
+            e(
+              'div',
+              { className: 'flex flex-col gap-gutter-md overflow-y-auto' },
+              e(
+                'div',
+                { className: 'flex items-center justify-between pb-3 border-b border-light-outline-variant' },
+                e('h2', { className: 'font-headline text-headline-md text-light-on-surface', 'data-design-text-token': 'headline-md' }, 'Saved Items (' + savedItems.length + ')'),
+                e(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: onClose,
+                    'aria-label': 'Close saved items',
+                    className: 'p-1 rounded hover:bg-light-surface-container text-light-on-surface',
+                  },
+                  e('span', { className: 'material-symbols-outlined text-[20px]' }, 'close')
+                )
+              ),
+              savedItems.length === 0
+                ? e('p', { className: 'font-body text-body-md text-light-on-surface-variant py-6' }, 'No saved items yet. Tap Save on any product detail page to bookmark it here.')
+                : savedItems.map(function (item) {
+                    const isFree = item.status === 'free' || item.price === 0;
+                    return e(
+                      'div',
+                      { key: item.id, className: 'flex items-center justify-between gap-3 py-2.5 border-b border-light-outline-variant/60' },
+                      e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: function () {
+                            onSelectProduct(item);
+                            onClose();
+                          },
+                          className: 'flex items-center gap-3 flex-1 min-w-0 text-left hover:opacity-85',
+                        },
+                        e('img', {
+                          src: item.image,
+                          alt: item.title,
+                          className: 'w-14 h-14 rounded object-cover shrink-0 bg-light-surface-container-low',
+                        }),
+                        e(
+                          'div',
+                          { className: 'flex flex-col gap-0.5 min-w-0' },
+                          e('span', { className: 'font-body text-body-md text-light-on-surface truncate' }, item.title),
+                          e('span', { className: 'font-body text-body-sm text-light-on-surface-variant truncate' }, item.seller || 'MuyTeuk Seller'),
+                          e('span', { className: 'font-title text-title-sm text-light-primary tabular-nums' }, isFree ? 'Free' : '$' + item.price.toFixed(2))
+                        )
+                      ),
+                      e(
+                        'button',
+                        {
+                          type: 'button',
+                          onClick: function () { onRemoveSaved(item.id); },
+                          'aria-label': 'Delete ' + item.title + ' from saved',
+                          className: 'inline-flex items-center gap-1 px-2.5 py-1.5 rounded border border-light-outline-variant text-light-error hover:bg-light-error/10 font-label text-label-sm shrink-0',
+                        },
+                        e('span', { className: 'material-symbols-outlined text-[16px]', 'aria-hidden': 'true' }, 'delete'),
+                        e('span', null, 'Delete')
+                      )
+                    );
+                  })
+            ),
+            e(
+              'div',
+              { className: 'pt-4 border-t border-light-outline-variant flex flex-col gap-3' },
+              savedItems.length > 0
+                ? e(
+                    'button',
+                    {
+                      type: 'button',
+                      onClick: onClearSaved,
+                      className: 'w-full py-2.5 px-4 rounded border border-light-error/40 text-light-error hover:bg-light-error/10 font-label text-label-lg',
+                    },
+                    'Clear All Saved'
+                  )
+                : null,
+              e(
+                'button',
+                {
+                  type: 'button',
+                  onClick: onClose,
+                  className: 'w-full py-2 px-4 rounded bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-lg',
+                },
+                'Continue Shopping'
+              )
+            )
+          )
+        );
+      }
+
+      function App() {
+        const [products, setProducts] = useState(PRODUCTS);
+        const [searchQuery, setSearchQuery] = useState('');
+        const [selectedCategory, setSelectedCategory] = useState('all');
+        const [selectedSubCategory, setSelectedSubCategory] = useState('all');
+        const [activeTab, setActiveTab] = useState('home');
+        const [selectedProduct, setSelectedProduct] = useState(null);
+        const [selectedSeller, setSelectedSeller] = useState(null);
+        const [cartItems, setCartItems] = useState([
+          { id: 'socks-6-pack', title: 'Black and Gray Athletic Cotton Socks - 6 Pairs', price: 10.90, qty: 2 },
+          { id: 'cotton-tshirt-2pack', title: 'Adults Plain Cotton T-Shirt - 2 Pack', price: 0, qty: 1 },
+        ]);
+        const [cartOpen, setCartOpen] = useState(false);
+        const [savedItems, setSavedItems] = useState([PRODUCTS[0], PRODUCTS[2]]);
+        const [savedOpen, setSavedOpen] = useState(false);
+
+        function handleToggleSave(product) {
+          setSavedItems(function (prev) {
+            const exists = prev.some(function (item) { return item.id === product.id; });
+            if (exists) {
+              return prev.filter(function (item) { return item.id !== product.id; });
+            }
+            return [product].concat(prev);
+          });
+        }
+
+        function handleRemoveSaved(id) {
+          setSavedItems(function (prev) {
+            return prev.filter(function (item) { return item.id !== id; });
+          });
+        }
+
+        function handleClearSaved() {
+          setSavedItems([]);
+        }
+        const [followedSellers, setFollowedSellers] = useState([]);
+
+        function handleToggleFollow(sellerName) {
+          setFollowedSellers(function (prev) {
+            if (prev.indexOf(sellerName) !== -1) {
+              return prev.filter(function (s) { return s !== sellerName; });
+            }
+            return prev.concat([sellerName]);
+          });
+        }
+        const [orders, setOrders] = useState([
+          {
+            id: 'MT-2026-1042',
+            date: 'Dec 1, 2026',
+            status: 'Delivered',
+            total: 39.94,
+            items: [
+              { title: 'Intermediate Size Basketball', price: 20.95, qty: 1 },
+              { title: '2 Slot Toaster - White', price: 18.99, qty: 1 },
+            ],
+          },
+        ]);
+        const [chatThreads, setChatThreads] = useState([
+          {
+            id: 'seller-1',
+            seller: 'Phnom Penh Home Goods',
+            messages: [
+              { from: 'seller', text: 'Soksabay! Let us know if you need same-day delivery for kitchenware.' },
+            ],
+          },
+          {
+            id: 'seller-2',
+            seller: 'Khmer Sports Hub',
+            messages: [
+              { from: 'seller', text: 'The Intermediate Size Basketball ships with a free air pump!' },
+            ],
+          },
+        ]);
+        const [activeThreadId, setActiveThreadId] = useState('seller-1');
+
+        const filteredProducts = useMemo(function () {
+          const q = searchQuery.trim().toLowerCase();
+          return products.filter(function (p) {
+            const matchesSearch = !q ||
+              p.title.toLowerCase().includes(q) ||
+              (p.seller && p.seller.toLowerCase().includes(q)) ||
+              (p.subCategory && p.subCategory.toLowerCase().includes(q));
+            const matchesCategory = selectedCategory === 'all' || p.category === selectedCategory;
+            const matchesSub = selectedSubCategory === 'all' || p.subCategory === selectedSubCategory;
+            return matchesSearch && matchesCategory && matchesSub;
+          });
+        }, [products, searchQuery, selectedCategory, selectedSubCategory]);
+
+        const cartCount = useMemo(function () {
+          return cartItems.reduce(function (total, item) {
+            return total + item.qty;
+          }, 0);
+        }, [cartItems]);
+
+        function handleAddToCart(product, qty) {
+          setCartItems(function (prev) {
+            const existing = prev.find(function (item) { return item.id === product.id; });
+            if (existing) {
+              return prev.map(function (item) {
+                return item.id === product.id ? Object.assign({}, item, { qty: item.qty + qty }) : item;
+              });
+            }
+            return prev.concat([{ id: product.id, title: product.title, price: product.price, qty: qty }]);
+          });
+        }
+
+        function handleUpdateCartQty(id, newQty) {
+          if (newQty <= 0) {
+            handleRemoveItem(id);
+            return;
+          }
+          setCartItems(function (prev) {
+            return prev.map(function (item) {
+              return item.id === id ? Object.assign({}, item, { qty: newQty }) : item;
+            });
+          });
+        }
+
+        function handleRemoveItem(id) {
+          setCartItems(function (prev) {
+            return prev.filter(function (item) { return item.id !== id; });
+          });
+        }
+
+        function handlePlaceOrder() {
+          if (cartItems.length === 0) return;
+          const total = cartItems.reduce(function (sum, item) { return sum + item.price * item.qty; }, 0);
+          const newOrder = {
+            id: 'MT-2026-' + Math.floor(1050 + Math.random() * 8900),
+            date: 'Dec 2, 2026',
+            status: 'Processing',
+            total: total,
+            items: cartItems.slice(),
+          };
+          setOrders(function (prev) { return [newOrder].concat(prev); });
+          setCartItems([]);
+          setCartOpen(false);
+          setActiveTab('orders');
+        }
+
+        function handlePublishListing(newProduct) {
+          setProducts(function (prev) { return [newProduct].concat(prev); });
+          setSelectedCategory(newProduct.category);
+          setSelectedSubCategory('all');
+          setActiveTab('home');
+        }
+
+        function handleSendMessage(threadId, payload) {
+          const msgObj = typeof payload === 'string'
+            ? { from: 'me', text: payload }
+            : Object.assign({ from: 'me' }, payload);
+          setChatThreads(function (prev) {
+            return prev.map(function (t) {
+              return t.id === threadId
+                ? Object.assign({}, t, { messages: t.messages.concat([msgObj]) })
+                : t;
+            });
+          });
+          setTimeout(function () {
+            setChatThreads(function (prev) {
+              return prev.map(function (t) {
+                return t.id === threadId
+                  ? Object.assign({}, t, { messages: t.messages.concat([{ from: 'seller', text: 'Thanks for reaching out! Yes, it is ready for pickup or delivery in Phnom Penh.' }]) })
+                  : t;
+              });
+            });
+          }, 700);
+        }
+
+        function handleChatSeller(product) {
+          const sellerName = product.seller || 'MuyTeuk Seller';
+          const inquiry = 'Hi, is "' + product.title + '" still available?';
+          const linkedProduct = product && product.id ? product : null;
+          const msgPayload = linkedProduct
+            ? { from: 'me', text: inquiry, product: linkedProduct }
+            : { from: 'me', text: inquiry };
+          setSelectedProduct(null);
+          setSelectedSeller(null);
+          setActiveTab('chat');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          const existing = chatThreads.find(function (t) { return t.seller === sellerName; });
+          if (existing) {
+            setChatThreads(function (prev) {
+              return prev.map(function (t) {
+                return t.id === existing.id
+                  ? Object.assign({}, t, { messages: t.messages.concat([msgPayload]) })
+                  : t;
+              });
+            });
+            setActiveThreadId(existing.id);
+          } else {
+            const newId = 'seller-' + Date.now();
+            setChatThreads(function (prev) {
+              return [{ id: newId, seller: sellerName, messages: [msgPayload] }].concat(prev);
+            });
+            setActiveThreadId(newId);
+          }
+        }
+
+        function handleResetFilters() {
+          setSearchQuery('');
+          setSelectedCategory('all');
+          setSelectedSubCategory('all');
+        }
+
+        function handleSelectProduct(product) {
+          setSelectedSeller(null);
+          setSelectedProduct(product);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function handleSelectSeller(sellerName, sellerInitials) {
+          setSelectedProduct(null);
+          setSelectedSeller({ name: sellerName, initials: sellerInitials || 'MT' });
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function handleBuyNow(product) {
+          if (product.status === 'sold') return;
+          handleAddToCart(product, 1);
+          setCartOpen(true);
+        }
+
+        function handleSelectTab(tabId) {
+          setSelectedProduct(null);
+          setSelectedSeller(null);
+          setActiveTab(tabId);
+          if (tabId === 'home') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else if (tabId === 'search') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            const input = document.getElementById('search-input-01');
+            if (input) input.focus();
+          }
+        }
+
+        const showStorefront = !selectedProduct && !selectedSeller && (activeTab === 'home' || activeTab === 'search');
+
+        return e(
+          'div',
+          { id: 'top', className: 'min-h-screen flex flex-col bg-light-surface pb-24' },
+          e(Header, {
+            searchQuery: searchQuery,
+            onSearchChange: function (val) {
+              setSearchQuery(val);
+              setSelectedProduct(null);
+              setSelectedSeller(null);
+              if (activeTab !== 'home' && activeTab !== 'search') setActiveTab('home');
+            },
+            onSearchSubmit: function () {
+              setSelectedProduct(null);
+              setSelectedSeller(null);
+              setActiveTab('home');
+            },
+            savedCount: savedItems.length,
+            onOpenSaved: function () { setSavedOpen(true); },
+            onOpenOrders: function () {
+              setSelectedProduct(null);
+              setSelectedSeller(null);
+              setActiveTab('orders');
+            },
+            onOpenProfile: function () {
+              setSelectedProduct(null);
+              setSelectedSeller(null);
+              setActiveTab('profile');
+            },
+            onGoHome: function () {
+              setSelectedProduct(null);
+              setSelectedSeller(null);
+              setActiveTab('home');
+            },
+          }),
+          e(
+            'main',
+            { className: 'flex-1' },
+            selectedProduct
+              ? e(ProductDetailView, {
+                  product: selectedProduct,
+                  isSaved: savedItems.some(function (item) { return item.id === selectedProduct.id; }),
+                  onToggleSave: handleToggleSave,
+                  isFollowing: followedSellers.indexOf(selectedProduct.seller || 'MuyTeuk Seller') !== -1,
+                  onToggleFollow: handleToggleFollow,
+                  onSelectSeller: handleSelectSeller,
+                  onClose: function () { setSelectedProduct(null); },
+                  onAddToCart: handleAddToCart,
+                  onBuyNow: handleBuyNow,
+                  onChatSeller: handleChatSeller,
+                  onSelectCategory: function (catId) {
+                    setSelectedCategory(catId);
+                    setSelectedSubCategory('all');
+                  },
+                })
+              : null,
+            selectedSeller
+              ? e(ProfileView, {
+                  profileUser: selectedSeller,
+                  isOwnProfile: false,
+                  accountProducts: products.filter(function (p) { return p.seller === selectedSeller.name; }),
+                  orderCount: 0,
+                  isFollowing: followedSellers.indexOf(selectedSeller.name) !== -1,
+                  onToggleFollow: handleToggleFollow,
+                  onChatSeller: handleChatSeller,
+                  onSelectProduct: handleSelectProduct,
+                  onBackHome: function () {
+                    setSelectedSeller(null);
+                    setActiveTab('home');
+                  },
+                })
+              : null,
+            showStorefront
+              ? e(
+                  React.Fragment,
+                  null,
+                  e(ExploreBanner, {
+                    resultCount: filteredProducts.length,
+                    totalCount: products.length,
+                    searchQuery: searchQuery,
+                    activeCategory: selectedCategory,
+                  }),
+                  e(CategoryBar, {
+                    selectedCategory: selectedCategory,
+                    selectedSubCategory: selectedSubCategory,
+                    onSelectCategory: setSelectedCategory,
+                    onSelectSubCategory: setSelectedSubCategory,
+                  }),
+                  e(FeaturedScrollRow, {
+                    products: products.slice(8),
+                    onAddToCart: handleAddToCart,
+                    onSelectProduct: handleSelectProduct,
+                  }),
+                  e(ProductGrid, {
+                    products: filteredProducts,
+                    cartItems: cartItems,
+                    onAddToCart: handleAddToCart,
+                    onClearSearch: handleResetFilters,
+                    onSelectProduct: handleSelectProduct,
+                    onChatSeller: handleChatSeller,
+                  })
+                )
+              : null,
+            !selectedProduct && !selectedSeller && activeTab === 'post'
+              ? e(PostListingView, {
+                  onPublish: handlePublishListing,
+                  onCancel: function () { setActiveTab('home'); },
+                })
+              : null,
+            !selectedProduct && !selectedSeller && activeTab === 'chat'
+              ? e(ChatView, {
+                  threads: chatThreads,
+                  activeThreadId: activeThreadId,
+                  onSelectThread: setActiveThreadId,
+                  onSendMessage: handleSendMessage,
+                  onSelectSeller: handleSelectSeller,
+                  onSelectProduct: handleSelectProduct,
+                  onBackHome: function () { setActiveTab('home'); },
+                })
+              : null,
+            !selectedProduct && !selectedSeller && activeTab === 'orders'
+              ? e(OrdersView, {
+                  orders: orders,
+                  onBackHome: function () { setActiveTab('home'); },
+                })
+              : null,
+            !selectedProduct && !selectedSeller && activeTab === 'profile'
+              ? e(ProfileView, {
+                  profileUser: { name: 'Sokha Meas', initials: 'SM' },
+                  isOwnProfile: true,
+                  accountProducts: products.filter(function (p) { return p.seller === 'Sokha Meas'; }),
+                  orderCount: orders.length,
+                  onSelectProduct: handleSelectProduct,
+                  onOpenOrders: function () { setActiveTab('orders'); },
+                  onOpenPost: function () { setActiveTab('post'); },
+                  onBackHome: function () { setActiveTab('home'); },
+                })
+              : null
+          ),
+          e(Footer),
+          e(BottomNavbar, {
+            activeTab: activeTab,
+            onSelectTab: handleSelectTab,
+          }),
+          e(SavedDrawer, {
+            isOpen: savedOpen,
+            onClose: function () { setSavedOpen(false); },
+            savedItems: savedItems,
+            onRemoveSaved: handleRemoveSaved,
+            onClearSaved: handleClearSaved,
+            onSelectProduct: handleSelectProduct,
+          })
+        );
+      }
+
+      const rootEl = document.getElementById('root');
+      ReactDOM.createRoot(rootEl).render(e(App));
+    })();
+  </script>
+
+
+</body></html>

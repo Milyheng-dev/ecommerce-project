@@ -8,7 +8,7 @@
 }
 
 .background-image {
-  background-image: url('../../public/images/footer/khmerBg.png');
+  background-image: url('https://ik.imagekit.io/dfg52xsnm/Image-project/footer/Serene%20Blue%20Wave%20Banner.png');
   background-repeat: no-repeat;
   /* prevents repeating */
   background-size: cover;
@@ -100,4 +100,24 @@
     grid-template-columns: 1fr;
     gap: 25px;
   }
+}
+
+.footer-logo {
+  width: 100px;
+}
+
+.img-text-logo {
+  height: 45px;
+}
+.footer-bottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #cfcfcf;
+  padding-top: 10px;
+  padding-bottom: 10px ;
+}
+
+.copyright-text {
+  padding: 20px;
 }
